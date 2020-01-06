@@ -1,0 +1,40 @@
+{
+  "pages": [
+
+    "pages/home/home",
+    "pages/community/community",
+    "pages/head/head",
+    "pages/index/index",
+    
+    "pages/logs/logs"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "LifeSaver急救",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "selectedColor":"#f23030",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "iconPath": "pages/img/footer/home.png",
+        "text": "主页",
+        "selectedIconPath": "pages/img/footer/homes.png"
+      },
+      {"pagePath": "pages/community/community",
+        "iconPath": "pages/img/footer/class.png",
+        "text": "社区",
+        "selectedIconPath": "pages/img/footer/classs.png"
+      },
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "pages/img/footer/my.png",
+        "text": "我的",
+        "selectedIconPath": "pages/img/footer/mys.png"
+      }
+    ]
+  },
+    "sitemapLocation": "sitemap.json"
+}
