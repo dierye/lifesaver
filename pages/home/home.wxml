@@ -1,0 +1,7 @@
+<view class="concet">
+<button bindtap="" class="hurt" >创伤</button>
+<button bindtap="" class="medical">医疗</button>
+<button bindtap="" class="poison"><view class="text-posion"> 中毒</view></button>
+<button bindtap="" class="sos">呼救</button>
+
+</view>

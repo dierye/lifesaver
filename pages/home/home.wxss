@@ -1,0 +1,73 @@
+page{
+  background-color: rgb(235, 243, 243);
+  background-image: url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/b.jpg?sign=c947954ce5bef5cb4aee7b33bbbabf9c&t=1578396735");
+  background-size: 100% ;
+}
+button{
+  width:calc(270vmin / 7.5);
+  height:calc(270vmin / 7.5);
+ padding-top:75rpx;
+  background-color:white;
+  line-height:300rpx ;
+  border-radius: 25rpx;
+  font-size: 45rpx;
+}
+.hurt{
+   transform:rotate(-20deg);
+  position:  absolute;
+  left:37rpx;
+  top: 160rpx;
+  box-shadow: 0 0 3px rgb(138, 117, 117);
+  background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/hurt.png?sign=cd45025f73dc92c3f1cba53afc312d64&t=1578397586");
+  background-repeat:no-repeat;
+  background-size: 60% ;
+  background-position:57rpx 20rpx; 
+ 
+}
+.medical{
+  transform:rotate(20deg);
+  position:  absolute;
+  right: 37rpx;
+  top: 160rpx;
+  box-shadow: 0 0 3px rgb(138, 117, 117);
+  background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/medical.png?sign=2325bceffa311fbebe3e208b60e84314&t=1578397600") ;
+  background-repeat:no-repeat;
+  background-size: 50% ;
+  background-position:70rpx 30rpx; 
+}
+.poison{
+  position:  absolute;
+  top: 500rpx;
+  left: 235rpx;
+  box-shadow: 0 0 3px rgb(138, 117, 117);
+  transform:rotate(45deg);
+}
+.text-posion
+{
+   width:270rpx;
+  height:270rpx;
+  transform:rotate(-45deg);
+  text-align: center;
+  line-height: 510rpx;
+  background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/poison.png?sign=70d57185c14b378b05ee36ebf5b12840&t=1578397612");
+  background-repeat:no-repeat;
+  background-size: 65% ;
+  background-position:50rpx 35rpx; 
+  position:  absolute;
+  top: 0px;
+  left: -3rpx; 
+}
+.sos{
+  width:180rpx;
+  height:180rpx;
+  line-height:130rpx;
+  font-size: 35rpx;
+  position:  absolute;
+  border-radius: 120rpx;
+  top: 326rpx;
+  left: 278rpx;
+  background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/sos.png?sign=3cf1ab456ecf6614486bd5e757c13ecf&t=1578397627");
+    background-repeat:no-repeat;
+  background-size: contain ;
+  color: white;
+}

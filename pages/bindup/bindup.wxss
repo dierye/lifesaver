@@ -1,0 +1,33 @@
+page{
+  background-image: url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/b.jpg?sign=2778343711c30d618f36467372904b57&t=1578397319");
+  background-size: 100% ;
+}
+.man{
+  width:570rpx;
+  height:1200rpx;
+   position:  absolute;
+   right:152rpx;
+   top: 20rpx;
+  background-repeat:no-repeat;
+  background-size: 150% ;
+   background-position:-60rpx -10rpx; 
+  background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/bindup/man.png?sign=90de34d1912cfc7aa18d4dd330fc2f85&t=1578397548");
+}
+button{
+ width: 1rpx;
+  height: 55rpx;
+   border-radius: 50%;
+   background-color: red;
+    box-shadow: 0 0 3rpx rgb(138, 117, 117);
+}
+.head{ 
+  position:  absolute;
+  left:355rpx;
+  top: 54rpx;
+}
+.heart{
+   position:  absolute;
+  left:405rpx;
+  top: 275rpx;
+}
+
