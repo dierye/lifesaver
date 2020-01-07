@@ -1,0 +1,4 @@
+<view class="man">
+<button  bindtap="headBtn" class="head" ></button>
+<button bindtap="" class="heart" ></button>
+</view>

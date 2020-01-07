@@ -5,6 +5,7 @@
     "pages/community/community",
     "pages/head/head",
     "pages/index/index",
+    "pages/bindup/bindup",
     
     "pages/logs/logs"
   ],
@@ -22,6 +23,12 @@
         "iconPath": "pages/img/footer/home.png",
         "text": "主页",
         "selectedIconPath": "pages/img/footer/homes.png"
+      },
+      {
+        "pagePath": "pages/bindup/bindup",
+        "iconPath": "pages/img/footer/bindup.png",
+        "text": "快速包扎",
+        "selectedIconPath": "pages/img/footer/bindups.png"
       },
       {"pagePath": "pages/community/community",
         "iconPath": "pages/img/footer/class.png",
