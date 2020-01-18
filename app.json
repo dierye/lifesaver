@@ -6,8 +6,9 @@
     "pages/head/head",
     "pages/index/index",
     "pages/bindup/bindup",
-    
-    "pages/logs/logs"
+    "pages/logs/logs",
+    "pages/search/search"
+
   ],
   "window": {
     "backgroundTextStyle": "light",
@@ -16,7 +17,7 @@
     "navigationBarTextStyle": "black"
   },
   "tabBar": {
-    "selectedColor":"#f23030",
+    "selectedColor": "#f23030",
     "list": [
       {
         "pagePath": "pages/home/home",
@@ -30,7 +31,8 @@
         "text": "快速包扎",
         "selectedIconPath": "pages/img/footer/bindups.png"
       },
-      {"pagePath": "pages/community/community",
+      {
+        "pagePath": "pages/community/community",
         "iconPath": "pages/img/footer/class.png",
         "text": "社区",
         "selectedIconPath": "pages/img/footer/classs.png"
@@ -43,5 +45,5 @@
       }
     ]
   },
-    "sitemapLocation": "sitemap.json"
+  "sitemapLocation": "sitemap.json"
 }

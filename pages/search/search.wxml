@@ -1,0 +1,20 @@
+<!--pages/search/search.wxml-->
+<view class='header' >  
+      <view class="search">  
+        <view class="search_arr">  
+          <icon class="searchcion" size='20' type='search' ></icon>  
+          <input class=""   bindinput='handleInput'  focus="{{inputShowed}}" value="{{inputkey}}"/> 
+        </view> 
+        <view class="search_result">
+          <view wx:for="{{newsList}}">
+            {{item.message}}
+          </view>
+        </view> 
+      </view>  
+    </view>  
+<view class="concet">
+<view wx:for="{{array}}" class="list">
+{{item.message}}
+</view>
+</view> 
+

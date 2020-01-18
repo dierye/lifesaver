@@ -1,7 +1,16 @@
+<view class='header' bindtap="suo">  
+      <view class="search">  
+        <view class="search_arr">  
+          <icon class="searchcion" size='20' type='search'></icon>  
+          <view class="input"   bindtap="input_search"></view> 
+        </view>  
+      </view>  
+      <!-- 12ob  -->
+    </view>  
+
 <view class="concet">
 <button bindtap="" class="hurt" >创伤</button>
 <button bindtap="" class="medical">医疗</button>
 <button bindtap="" class="poison"><view class="text-posion"> 中毒</view></button>
 <button bindtap="" class="sos">呼救</button>
-
-</view>
+</view> 
