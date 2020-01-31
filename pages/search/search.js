@@ -1,4 +1,5 @@
 // pages/search/search.js
+const DB=wx.cloud.database().collection("search")
 Page({
 
   /**
@@ -7,17 +8,17 @@ Page({
   data: {
     inputShowed: false,
     key:[],
-    array:[{
-      message:'中毒',
-    },{
-        message: '头疼'
-    },{
-      message: '急救'
-  },{
-    message: 'EDA'
-}
-    ],
+    array:[],
     newsList:[]
+  },
+  bindtapFunc: function (e) {
+
+    console.log(e.currentTarget.dataset.text)
+    var that = this;
+    wx.navigateTo({
+
+      url:'../../pages/search_detail/search_detail?val=' + e.currentTarget.dataset.text
+       })
   },
   //输入框值改变，就会触发
   handleInput(e){
@@ -44,7 +45,7 @@ search(key){
   console.log(this.data.array);
     for (let i in this.data.array) {
      
-     if (this.data.array[i].message.indexOf(key) >= 0) {//查找
+      if (this.data.array[i].name.indexOf(key) >= 0 || this.data.array[i].ename.indexOf(key) >= 0) {//查找
    
       arr.push(this.data.array[i])
      }
@@ -53,7 +54,7 @@ search(key){
     if (arr.length == 0) {
      that.setData({
       newsList:[
-        {message:'没有找到'}
+        {name:'没有找到'}
       ]
      })
     } else {
@@ -70,7 +71,17 @@ search(key){
    * 生命周期函数--监听页面加载
    */
   onLoad: function (options) {
-
+    var that = this;
+    DB.get({
+      //如果查询成功的话    
+      success(res) {
+      //  console.log(res.data)
+        //这一步很重要，给ne赋值，没有这一步的话，前台就不会显示值      
+        that.setData({
+          array: res.data
+        })
+      }
+    })
   },
 
   /**

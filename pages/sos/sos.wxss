@@ -1,0 +1,32 @@
+/* pages/sos/sos.wxss */
+page{
+  height:100%;
+  background-color: red; 
+}
+.countDown{
+  width:220rpx;
+  height:220rpx;
+  line-height:200rpx;
+  font-size: 55rpx;
+  position:  absolute;
+  border-radius: 120rpx;
+  top: 256rpx;
+  left: 278rpx;
+  background-size: contain ;
+  color: white;
+  background-color: red;
+  border:2px solid white;
+}
+.cancel{
+  width:180rpx;
+  height:180rpx;
+  line-height:180rpx;
+  font-size: 55rpx;
+  position:  absolute;
+  border-radius: 150rpx;
+  top: 556rpx;
+  left: 298rpx;
+  background-size: contain ;
+  color: red;
+  background-color: rgb(226, 220, 220) ;
+}

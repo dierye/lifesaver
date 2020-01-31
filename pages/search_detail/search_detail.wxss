@@ -1,0 +1,20 @@
+/* pages/search_detail/search_detail.wxss */
+.header{
+font-size: 55rpx;
+padding-left: 25rpx;
+}
+.header_detail{
+  font-size: 35rpx;
+  text-indent: 2em;
+  margin:5rpx;
+}
+.concet{
+font-size: 40rpx;
+padding-left: 25rpx;
+  margin:5rpx;
+}
+.list_detail{
+    font-size: 35rpx;
+  text-indent: 2em;
+  padding: 5rpx 0;
+}

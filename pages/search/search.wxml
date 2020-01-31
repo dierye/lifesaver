@@ -7,14 +7,14 @@
         </view> 
         <view class="search_result">
           <view wx:for="{{newsList}}">
-            {{item.message}}
+            <view data-text="{{item.name}}" bindtap="bindtapFunc">{{item.name}}</view>
           </view>
         </view> 
       </view>  
     </view>  
 <view class="concet">
-<view wx:for="{{array}}" class="list">
-{{item.message}}
+<view wx:for="{{array}}" class="list" wx:key="{{array.id}}">
+<view data-text="{{item.name}}" bindtap="bindtapFunc">{{item.name}}</view>
 </view>
 </view> 
 

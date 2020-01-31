@@ -1,14 +1,16 @@
 {
   "pages": [
-
+ 
     "pages/home/home",
     "pages/community/community",
     "pages/head/head",
     "pages/index/index",
     "pages/bindup/bindup",
     "pages/logs/logs",
-    "pages/search/search"
-
+    "pages/search/search",
+    "pages/search_detail/search_detail",
+    "pages/hurt/hurt",
+      "pages/sos/sos"
   ],
   "window": {
     "backgroundTextStyle": "light",

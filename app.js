@@ -1,6 +1,10 @@
 //app.js
 App({
   onLaunch: function () {
+    //云开发环境初始化
+    wx.cloud.init({
+      env:"main-wc2xz"
+    })
     // 展示本地存储能力
     var logs = wx.getStorageSync('logs') || []
     logs.unshift(Date.now())

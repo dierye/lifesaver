@@ -1,0 +1,6 @@
+<!--pages/sos/sos.wxml-->
+<view class="body">
+<button class='countDown'>{{countDownNum}}</button>
+<button bindtap="cancelBtn" class="cancel" >取消</button>
+</view>
+
