@@ -1,5 +1,6 @@
 // pages/hurt/hurt.js
 const DB = wx.cloud.database().collection("search")
+let type = ""
 Page({
   /**
    * 页面的初始数据
@@ -11,18 +12,42 @@ Page({
 
     console.log(e.currentTarget.dataset.text)
     var that = this;
-    wx.navigateTo({
-
-      url: '../../pages/search_detail/search_detail?val=' + e.currentTarget.dataset.text
-    })
+    if(type=='P'||type=='H'){
+      wx.navigateTo({
+        url: '../../pages/search_detail/search_detail?val=' + e.currentTarget.dataset.text
+      })
+    }
+    if (type == 'M') {
+      wx.navigateTo({
+        url: '../../pages/medical/medical?val=' + e.currentTarget.dataset.text
+      })
+    }
   },
   /**
    * 生命周期函数--监听页面加载
    */
   onLoad: function (options) {
     var that = this;
+    console.log(options)
+    type = options.val
+    console.log(type)
+    if(type=='H'){
+      wx.setNavigationBarTitle({
+        title: "内外伤"
+      })
+    }
+    if (type == 'P') {
+      wx.setNavigationBarTitle({
+        title: "中毒"
+      })
+    }
+    if (type == 'M') {
+      wx.setNavigationBarTitle({
+        title: "医疗"
+      })
+    }
     DB.where({
-      type: 'H'
+      type: type
     }).get({
   
       success(res) {

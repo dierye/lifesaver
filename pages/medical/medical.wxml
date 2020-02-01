@@ -1,0 +1,17 @@
+<!--pages/medical/medical.wxml-->
+<video class="header" src="{{url}}"> </video>
+<view class="concet">
+<view class="concet_detail">
+{{titles[0]}}
+<view wx:for="{{skil}}" class="list" >
+<view class="list_detail">{{item}}</view>
+</view>
+</view>
+
+<view class="concet_detail">
+{{titles[1]}}
+<view wx:for="{{meth}}" class="list" >
+<view class="list_detail">{{item}}</view>
+</view>
+</view>
+</view>

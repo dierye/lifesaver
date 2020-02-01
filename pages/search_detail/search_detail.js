@@ -9,7 +9,8 @@ Page({
     newname:"",
     arr: [],
     sym:[],
-    meth:[]
+    meth:[],
+    titles:[]
   },
   /**
    * 生命周期函数--监听页面加载
@@ -35,7 +36,8 @@ Page({
         that.setData({
           arr: res.data,
           sym: res.data[0].symptom.split("|"),
-          meth: res.data[0].method.split("|")
+          meth: res.data[0].method.split("|"),
+          titles: res.data[0].title.split("|"),
         })
       }
     })

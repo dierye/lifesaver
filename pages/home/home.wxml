@@ -9,8 +9,8 @@
     </view>  
 
 <view class="concet">
-<button bindtap="hurtBtn" class="hurt" >内外伤</button>
-<button bindtap="" class="medical">医疗</button>
-<button bindtap="" class="poison"><view class="text-posion"> 中毒</view></button>
+<button class="hurt"  data-text="H" bindtap="bindtapBtn">内外伤</button>
+<button bindtap="bindtapBtn" class="medical"  data-text="M" >医疗</button>
+<button bindtap="bindtapBtn" class="poison"  data-text="P" ><view class="text-posion"> 中毒</view></button>
 <button bindtap="sosBtn" class="sos" >呼救</button>
 </view> 

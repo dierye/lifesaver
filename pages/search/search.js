@@ -14,11 +14,20 @@ Page({
   bindtapFunc: function (e) {
 
     console.log(e.currentTarget.dataset.text)
+    console.log(e.currentTarget.dataset.type)
     var that = this;
-    wx.navigateTo({
+    if (e.currentTarget.dataset.type == 'H' || e.currentTarget.dataset.type=='P'){
+      wx.navigateTo({
 
-      url:'../../pages/search_detail/search_detail?val=' + e.currentTarget.dataset.text
-       })
+        url: '../../pages/search_detail/search_detail?val=' + e.currentTarget.dataset.text
+      })
+    }
+    if (e.currentTarget.dataset.type  == 'M') {
+      wx.navigateTo({
+        url: '../../pages/medical/medical?val=' + e.currentTarget.dataset.text
+      })
+    }
+  
   },
   //输入框值改变，就会触发
   handleInput(e){

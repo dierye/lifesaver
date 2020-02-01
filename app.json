@@ -1,6 +1,6 @@
 {
   "pages": [
- 
+  
     "pages/home/home",
     "pages/community/community",
     "pages/head/head",
@@ -10,7 +10,9 @@
     "pages/search/search",
     "pages/search_detail/search_detail",
     "pages/hurt/hurt",
-      "pages/sos/sos"
+    "pages/sos/sos",
+          "pages/medical/medical"
+
   ],
   "window": {
     "backgroundTextStyle": "light",
