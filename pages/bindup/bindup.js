@@ -1,7 +1,14 @@
 Page({
-  headBtn: function (options) {
+  headBtn: function (e) {
+    console.log(e.currentTarget.dataset.text)
     wx.navigateTo({
-      url: '../head/head',
+      url: '../head/head?val=' + e.currentTarget.dataset.text,
     })
   },
+  shoulderBtn: function (e) {
+    console.log(e.currentTarget.dataset.text)
+    wx.navigateTo({
+      url: '../head/head?val=' + e.currentTarget.dataset.text,
+    })
+  }
 })

@@ -1,4 +1,4 @@
 <view class="man">
-<button  bindtap="headBtn" class="head" ></button>
-<button bindtap="" class="heart" ></button>
+<button  data-text="头部包扎" bindtap="headBtn" class="head" ></button>
+<button data-text="肩部包扎"  bindtap="shoulderBtn" class="shoulder" ></button>
 </view>

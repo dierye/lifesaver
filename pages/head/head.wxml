@@ -1,3 +1,9 @@
-<view class="pic"></view>
-<view class="tex">三角巾头部包扎
-先把三角巾基底折叠放于前额，两边拉到脑后与基底先作一半结，然后绕至前额作结，固定。</view>
+<view class="concet">
+{{arr[0].mname}}
+<text>视频学习</text>
+<video class="vid" src="{{url}}"></video>
+<text>图片学习</text>
+<image class="pic" src="{{arr[0].pic}}"></image>
+<text>操作方法 </text>
+<view class="tex">{{arr[0].method}}</view>
+</view>

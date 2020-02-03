@@ -4,6 +4,67 @@ Page({
   data: {
     focus: false,
   },
+  longPress: function () {
+
+    wx.makePhoneCall({
+
+      phoneNumber: '18324611668',
+
+    })
+  },
+  /*touchStart: function (e) {
+
+    var that = this;
+
+    that.setData({
+
+      touchStart: e.timeStamp
+
+    })
+
+  },
+ 
+  touchEnd: function (e) {
+
+    var that = this;
+
+    that.setData({
+
+      touchEnd: e.timeStamp
+
+    })
+
+  },
+
+  pressTap: function () {
+
+    var that = this;
+
+    var touchTime = that.data.touchEnd - that.data.touchStart;
+
+    if (touchTime > 1000) { //自定义长按时长，单位为ms
+
+      wx.showModal({
+
+        title: '警告️',
+
+        content: '你将清空小程序本地所有缓存！',
+
+        success: function (res) {
+
+          if (res.confirm) {
+
+            wx.clearStorageSync();
+
+          }
+
+        }
+
+      })
+
+     }
+
+  },*/
   bindtapBtn: function (e) {
 
     console.log(e.currentTarget.dataset.text)

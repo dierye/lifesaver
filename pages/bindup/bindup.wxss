@@ -25,9 +25,9 @@ button{
   left:355rpx;
   top: 54rpx;
 }
-.heart{
+.shoulder{
    position:  absolute;
-  left:405rpx;
-  top: 275rpx;
+  left:415rpx;
+  top: 195rpx;
 }
 

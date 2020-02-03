@@ -1,6 +1,6 @@
 {
   "pages": [
-  
+ 
     "pages/home/home",
     "pages/community/community",
     "pages/head/head",
@@ -11,7 +11,7 @@
     "pages/search_detail/search_detail",
     "pages/hurt/hurt",
     "pages/sos/sos",
-          "pages/medical/medical"
+    "pages/medical/medical"
 
   ],
   "window": {
