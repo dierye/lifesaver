@@ -12,6 +12,38 @@ button{
   border-radius: 25rpx;
   font-size: 45rpx;
 }
+.phone{
+  position:  absolute;
+  right:27rpx;
+  bottom: 20rpx;
+}
+.aid,.police{
+  width: 190rpx;
+  height:100rpx;
+  font-size: 38rpx;
+  text-align: center;
+  line-height: 100rpx;
+  border-radius: 25rpx;
+  background-color:white;
+   box-shadow: 0 0 3px rgb(138, 117, 117);
+   margin:10rpx;
+}
+.aid text::before{
+content: " ";
+display: inline-block;
+height: 40rpx;
+width: 45rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/%E6%95%91%E6%8A%A4%E8%BD%A6.png?sign=c48a74b5918053c5fd31b5126b1bff24&t=1580710000) no-repeat;
+background-size: 100%;
+}
+.police text::before{
+content: " ";
+display: inline-block;
+height: 40rpx;
+width: 45rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/%E8%AD%A6%E8%BD%A6.png?sign=b263f14e058fbe09b5eb6f0199056d3c&t=1580710578) no-repeat;
+background-size: 100%;
+}
 .hurt{
    transform:rotate(-20deg);
   position:  absolute;
@@ -64,7 +96,7 @@ button{
   font-size: 35rpx;
   position:  absolute;
   border-radius: 120rpx;
-  top: 426rpx;
+  top: 436rpx;
   left: 278rpx;
   background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/sos.png?sign=3cf1ab456ecf6614486bd5e757c13ecf&t=1578397627");
     background-repeat:no-repeat;

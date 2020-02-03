@@ -1,4 +1,4 @@
-<view class='header' bindtap="suo">  
+<view class='header'>  
       <view class="search">  
         <view class="search_arr">  
           <icon class="searchcion" size='20' type='search'></icon>  
@@ -7,9 +7,12 @@
       </view>  
       <!-- 12ob  -->
     </view>  
-
+<view class="phone">
+<view bindlongpress="aidBtn" class="aid"><text>120</text></view>
+<view bindlongpress="policeBtn" class="police"><text>110</text></view>
+</view>
 <view class="concet">
-<button class="hurt"  data-text="H" bindtap="bindtapBtn">内外伤</button>
+<button bindtap="bindtapBtn" class="hurt"  data-text="H" >内外伤</button>
 <button bindtap="bindtapBtn" class="medical"  data-text="M" >医疗</button>
 <button bindtap="bindtapBtn" class="poison"  data-text="P" ><view class="text-posion"> 中毒</view></button>
 <button bindtap='sosBtn' bindlongpress='longPress'  class="sos" >呼救</button>

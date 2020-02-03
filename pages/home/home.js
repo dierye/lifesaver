@@ -89,5 +89,23 @@ Page({
     wx.navigateTo({
       url: '../sos/sos',
     })
+  },
+  policeBtn: function () {
+
+    wx.makePhoneCall({
+
+      phoneNumber: '110',
+
+    })
+
+  }, 
+  aidBtn: function () {
+
+    wx.makePhoneCall({
+
+      phoneNumber: '120',
+
+    })
+
   }
 })
