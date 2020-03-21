@@ -1,0 +1,100 @@
+/* pages/index/newAED/newAED.wxss */
+
+.reportform {
+  width: 90%;
+  margin: auto;
+  margin-top: 50rpx;
+}
+
+.inputview {
+  margin: 30rpx 0;
+  line-height: 80rpx;
+}
+
+.title {
+  line-height: 30rpx;
+}
+/* 未选中的 背景样式 */
+radio .wx-radio-input{
+   border-radius: 50%;/* 圆角 */
+   width: 40rpx;
+   height: 40rpx;
+}
+/* 选中后的 背景样式 （红色背景 无边框 可根据UI需求自己修改） */
+radio .wx-radio-input.wx-radio-input-checked{
+   border: none;
+   background: green;
+}
+/* 选中后的 对勾样式 （白色对勾 可根据UI需求自己修改） */
+radio .wx-radio-input.wx-radio-input-checked::before{
+   border-radius: 50%;/* 圆角 */
+   width: 40rpx; /* 选中后对勾大小，不要超过背景的尺寸 */
+   height: 40rpx; /* 选中后对勾大小，不要超过背景的尺寸 */
+   line-height: 40rpx;
+   text-align: center;
+   font-size:30rpx; /* 对勾大小 30rpx */
+   color:#fff; /* 对勾颜色 白色 */
+   background: transparent;
+   transform:translate(-50%, -50%) scale(1);
+   -webkit-transform:translate(-50%, -50%) scale(1);
+}
+
+.info {
+  border: 1px solid #ccc;
+  padding: 10rpx;
+}
+
+.moreimg{
+  width: 150rpx;
+}
+.loadimg::before{
+  content: '';
+  display: block;
+  width: 150rpx;
+  height: 150rpx;
+  background-color: #666;
+  opacity: 0.4;
+  position: absolute;
+  top: 0rpx;
+}
+.loadimg{
+  width: 150rpx;
+  height: 150rpx;
+  display: inline-block;
+  border: solid 4rpx #aaa;
+  margin: 0 20rpx;
+  background-image:url('https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/AED.png?sign=f71536c5b4bfcc3fad8a597c2bc7d342&t=1583993343');
+  background-repeat:no-repeat; 
+  background-size:100% 100%; 
+  position: relative
+}
+.imgviews{
+  width: 250rpx;
+  display: inline-block;
+  margin: 0 20rpx;
+}
+.myimgs {
+  width: 250rpx;
+  border: solid 2rpx #666;
+}
+.detail{
+  margin: 15rpx;
+  height: 200rpx;
+  line-height: 40rpx;
+}
+/* 表单类通用*/
+
+.subClass_btn2 {
+  margin-top: 40rpx;
+  width: 60%;
+  height: 80rpx;
+  line-height: 80rpx;
+  font-size: 30rpx;
+  color: #fff;
+  background: #20bd03;
+  margin-bottom: 100rpx;
+}
+#mymap{
+  margin: auto;
+  border: solid 5rpx #20bd03;
+}

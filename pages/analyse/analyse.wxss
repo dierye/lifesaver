@@ -1,0 +1,57 @@
+/* pages/analyse/analyse.wxss */
+page{
+  margin: 0;
+}
+.container{
+  margin:auto;
+  width: 90%;
+  margin-top: 30rpx;
+  padding: 0;
+}
+.title{
+  font-size: 40rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+}
+.inputdata{
+  color: rgb(7, 167, 7);
+  display: inline-block;
+  border: solid 2rpx #ccc;
+  width: 120rpx;
+  margin-right: 10rpx;
+}
+.calBtn{
+  width: 200rpx;
+  margin: 10rpx 0;
+  height: 80rpx;
+  line-height: 80rpx;
+  font-weight: bold;
+}
+.getBMI{
+  display: inline-block;
+  width: 40%;
+  text-align: left;
+}
+.analysis{
+  margin:10rpx;
+}
+.bodyview{
+  display: inline-block;
+  border: solid #ccc 2rpx;
+  margin-top: 30rpx;
+  margin-bottom: 30rpx;
+  margin-left: 20rpx;
+  text-align: center;
+}
+.bodyimg{
+  width: 300rpx;
+  height: 500rpx;
+  margin: auto;
+}
+.paramInput{
+  width: 100%;
+  margin: auto;
+}
+.items{
+  margin: 20rpx 0;
+}

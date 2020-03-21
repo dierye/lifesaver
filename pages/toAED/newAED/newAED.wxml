@@ -1,0 +1,45 @@
+<!--pages/index/newAED/newAED.wxml-->
+<view class='reportform'>
+
+  <form bindsubmit="finishReport">
+
+    <view class='inputview '>
+      <text class='title'>输入地址:</text>
+      <view class='info '>
+        <input  placeholder='手动输入地址或者自动定位' required  cursor-spacing='20' name='position'></input>
+      </view>
+      <view class="autoposition">
+        <radio bindtap="getPosition"  name='auto_radio' checked='{{checkflag}}'>定位到当前地址</radio>
+        <map id="mymap" style="display:{{showflag}}" longitude="{{longitude}}" latitude=" {{latitude}}" markers="{{markers}}" show-compass   show-location>
+          <view class="toolicons"></view>
+        </map>
+      </view>
+    </view>
+
+    <view class='inputview'>
+      <text class="title">上传照片:</text>
+      <view>
+        <view class='imgviews ' wx:for="{{imgpaths}}" wx:key='index'>
+          <image src="{{item}}" class="myimgs" mode="widthFix"></image>
+        </view>
+        <view class='loadimg ' bindtap="chuantupian">
+          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/%E6%B7%BB%E5%8A%A0.png?sign=dce08275edf6f5401f0b994cbe70cc8a&t=1584014324" class="moreimg" mode="widthFix"  ></image>
+        </view>
+      </view>
+    </view>
+
+    <view class='inputview'>
+      <text class='title'>位置描述:</text>
+      <view class='info'>
+        <textarea class="detail"  required  placeholder='如果公共AED被放置在室内、多楼层建筑或者其它不常见的位置，请仔细填写位置描述，便于找到。例如：XX体育馆2层东边厕所出门向右20米墙壁处' cursor-spacing='20' name="detial_location"></textarea>
+      </view>
+    </view>
+    <view class='inputview'>
+      <text class='title'>手机号码:</text>
+      <view class=' info'>
+        <input type="number" maxlength="11" required placeholder='仅用于信息核实' cursor-spacing='20' name='phone'></input>
+      </view>
+    </view>
+    <button class='subClass_btn2' formType="submit">提交</button>
+  </form>
+</view>

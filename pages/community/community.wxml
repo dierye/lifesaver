@@ -6,7 +6,7 @@
 <button class='news'>
 <image src='../img/community/news.png'></image><text>急救新闻播报</text> 
 </button>
-<button class='answer'>
+<button class='answer' bindtap="answerBtn">
 <image src='../img/community/answer.png'></image><text>急救知识答题</text>
 </button>
 <button class='game'>

@@ -1,0 +1,44 @@
+/* pages/answer/QandA/QandA.wxss */
+page{
+  background-color:#f9f8f7; 
+}
+.headText{
+  width: 90%;
+  margin: auto;
+  margin-top: 50rpx;
+}
+.grade{
+  float: left;
+}
+.qnum{
+  float: right;
+}
+.line{
+  clear: both;
+  padding-top: 20rpx;
+  border-bottom: #ccc 2px solid;
+}
+.question{
+  padding-top: 120rpx;
+  width: 80%;
+  margin:auto;
+  margin-bottom: 50rpx;
+}
+.answers{
+  margin-top: 30rpx;
+}
+.answers button{
+  margin-bottom: 40rpx;
+  width: 80%;
+  text-align: left;
+}
+.right{
+  width: 80%;
+  margin: auto;
+  margin-top: 150rpx;
+}
+.right text{
+  color: #99CC33;
+  font-weight: bold;
+  font-size:60rpx; 
+}

@@ -1,0 +1,35 @@
+/* pages/index/AEDuse/AEDuse.wxss */
+page{
+  background-color: #e6e4e3;
+}
+.container{
+  padding: 0;
+  width:90%;
+  margin: auto;
+  margin-top: 30rpx;
+}
+.text>view{
+  padding: 20rpx;
+  margin: 30rpx;
+  background-color: white;
+  border-radius: 20rpx;
+}
+.steps,.warning{
+  padding: 20rpx;
+  margin: 30rpx;
+  background-color: white;
+  border-radius: 20rpx;
+}
+.warning{
+  background-color: #FFCC99;
+  color: #CC0033;
+}
+.steps view,.warning view{
+  margin: 10rpx;
+  line-height: 40rpx;
+}
+.title{
+  font-weight: bold;
+  font-size: 40rpx;
+  color: #99CC33;
+}

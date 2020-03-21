@@ -1,14 +1,26 @@
 {
+  "cloud": true,
   "pages": [
-
     "pages/home/home",
     "pages/community/community",
     "pages/head/head",
     "pages/index/index",
     "pages/bindup/bindup",
-    
-    "pages/logs/logs"
+    "pages/logs/logs",
+    "pages/answer/end/end",
+    "pages/answer/index/index",
+    "pages/answer/QandA/QandA",
+    "pages/answer/success/success",
+    "pages/toAED/AEDmap/AEDmap",
+    "pages/toAED/AEDuse/AEDuse",
+    "pages/toAED/newAED/newAED",
+    "pages/analyse/analyse"
   ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
   "window": {
     "backgroundTextStyle": "light",
     "navigationBarBackgroundColor": "#fff",
@@ -16,7 +28,7 @@
     "navigationBarTextStyle": "black"
   },
   "tabBar": {
-    "selectedColor":"#f23030",
+    "selectedColor": "#f23030",
     "list": [
       {
         "pagePath": "pages/home/home",
@@ -30,7 +42,8 @@
         "text": "快速包扎",
         "selectedIconPath": "pages/img/footer/bindups.png"
       },
-      {"pagePath": "pages/community/community",
+      {
+        "pagePath": "pages/community/community",
         "iconPath": "pages/img/footer/class.png",
         "text": "社区",
         "selectedIconPath": "pages/img/footer/classs.png"
@@ -43,5 +56,5 @@
       }
     ]
   },
-    "sitemapLocation": "sitemap.json"
+  "sitemapLocation": "sitemap.json"
 }

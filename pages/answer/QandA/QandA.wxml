@@ -1,0 +1,16 @@
+<!--pages/answer/QandA/QandA.wxml-->
+<view class="headText">
+  <view class="grade"> 得分：{{grade}}</view>
+  <view class="qnum"> 题目：{{index+1}}/{{questionnum}}</view>
+</view>
+<view class="line"></view>
+<view >
+  <view class="question">{{index+1}}、{{net[index].question}}</view>
+  <view class="answers">
+    <button id="A" bindtap="Select">A、{{net[index].answer1}}</button>
+    <button id="B" bindtap="Select">B、{{net[index].answer2}}</button>
+    <button id="C" bindtap="Select">C、{{net[index].answer3}}</button>
+    <button id="D" bindtap="Select">D、{{net[index].answer4}}</button>
+  </view>
+  <view class="right">正确答案：<text>{{rightAnswer}}</text></view>
+</view>

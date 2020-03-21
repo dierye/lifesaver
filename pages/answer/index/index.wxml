@@ -1,0 +1,17 @@
+<!--pages/answer/index/index.wxml-->
+<view class="title">
+  急救知识答题
+</view>
+<view class="userinfo">
+      <open-data class="userinfo-avatar" mode="cover" type="userAvatarUrl"></open-data>
+      <open-data class="userinfo-nickname" type="userNickName"></open-data>
+</view>
+<view class="note">
+  欢迎来到<span>急救知识答题系统</span>，系统将随机从题库中抽取20道题，每题5分，80分通过。
+  系统会记录您的通过次数，努力答题吧！！
+</view>
+<view bindtap="StartButton" class="usermotto">
+      <view class="button-sp-area">
+        <button class="weui-btn" type="default" plain="true">开始</button>
+      </view>
+</view>

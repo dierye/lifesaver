@@ -4,10 +4,15 @@ const app = getApp()
 
 Page({
   data: {
-    motto: 'Hello World',
-    userInfo: {},
-    hasUserInfo: false,
-    canIUse: wx.canIUse('button.open-type.getUserInfo')
+    arrows:'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/rightnext.png?sign=829d883fc08918e8043cba17facf2f9f&t=1583598025',
+    menuitems: [
+      { text: '个人资料', url: '#', icon: 'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/person.png?sign=4a0c868cada00990981b30f137bad44a&t=1583598002', tips: '' },
+      { text: 'AED地图', url: '../toAED/AEDmap/AEDmap', icon: 'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/AEDmap.png?sign=fa5765ec5cd7325d1057b8e622862da5&t=1583598162', tips: ''  },
+      { text: '我的收藏', url: '#', icon: 'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/like.png?sign=dc0d5596cfa47d7c38ec992e1e70d95f&t=1583597967', tips: ''  },
+      { text: '答题记录', url: '#', icon: 'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/answerScore.png?sign=0536a5ef405d84ffc15daf6e9ad7576f&t=1583598177', tips: ''  },
+      { text: '身体指数分析', url: '../analyse/analyse', icon: 'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/analyze.png?sign=6880f781865d96bd21521b09c57306b8&t=1583598190', tips: ''  },
+      { text: '关于小程序', url: '#', icon: 'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/about.png?sign=8af6bb39050d1357adee2bcc21fdb107&t=1583689321', tips: '' }
+    ]
   },
   //事件处理函数
   bindViewTap: function() {
@@ -16,39 +21,7 @@ Page({
     })
   },
   onLoad: function () {
-    if (app.globalData.userInfo) {
-      this.setData({
-        userInfo: app.globalData.userInfo,
-        hasUserInfo: true
-      })
-    } else if (this.data.canIUse){
-      // 由于 getUserInfo 是网络请求，可能会在 Page.onLoad 之后才返回
-      // 所以此处加入 callback 以防止这种情况
-      app.userInfoReadyCallback = res => {
-        this.setData({
-          userInfo: res.userInfo,
-          hasUserInfo: true
-        })
-      }
-    } else {
-      // 在没有 open-type=getUserInfo 版本的兼容处理
-      wx.getUserInfo({
-        success: res => {
-          app.globalData.userInfo = res.userInfo
-          this.setData({
-            userInfo: res.userInfo,
-            hasUserInfo: true
-          })
-        }
-      })
-    }
+   
   },
-  getUserInfo: function(e) {
-    console.log(e)
-    app.globalData.userInfo = e.detail.userInfo
-    this.setData({
-      userInfo: e.detail.userInfo,
-      hasUserInfo: true
-    })
-  }
+  
 })

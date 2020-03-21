@@ -1,0 +1,8 @@
+<!--pages/answer/success/success.wxml-->
+<view class="both" >
+  <image class="img" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/images/%E5%BE%BD%E7%AB%A0.png?sign=ab7a4f66dabc1037a5b5beb9c9800685&t=1582882305"></image>
+  <view class="text">恭喜你通过本次测试！</view>
+  <view class="text">你的得分：{{getgrade}}</view>
+  <view class="text">目前总通过次数：{{passtimes}}</view>
+  <button bindtap="Again" class="again">再答一次</button><button bindtap="backCommunity" class="back">返回社区</button>
+</view>

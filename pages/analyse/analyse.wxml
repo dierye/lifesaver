@@ -1,0 +1,47 @@
+<!--pages/analyse/analyse.wxml-->
+<view class="container">
+  <view class="title">身体指数分析</view>
+  <view class="note">
+    <text style="font-size:28rpx;color:#888">身体质量指数 (Body Mass Index, 简称BMI), 亦称克托莱指数, 是目前国际上常用的衡量人体胖瘦程度以及是否健康的一个标准。BMI 值过低或超标，意味着你必须控制体重了。</text>
+  </view>
+  <view class="paramInput">
+  <view>
+    <view class="getBMI">
+    <button bindtap="getBMIdata" class="calBtn" type="primary">计算</button>
+    <view class="adviceview" style="display:{{showadviceview}};">
+      <view class="analysis">您的BMI指数为：
+        <text style="color:red;font-weight:bold;">{{BMIdata}}</text>
+      </view>
+      <view class="analysis">健康分析：
+        <text>{{adviceMsg}}</text>
+      </view>
+      <view class="analysis">对应健康体重：
+        <text style="color:#00af33;font-weight:bold;">{{minweight}}~{{maxweight}}</text>
+      </view>
+    </view>
+  </view>
+
+    <view class="bodyview">
+      <image src="{{bodyurl}}" class="bodyimg"></image>
+    </view>
+  </view>
+  
+    <view class="items">
+      <radio-group bindchange="radioChange">
+        <radio value="male" checked="true">男</radio>
+        <radio value="female">女</radio>
+      </radio-group>
+    </view>
+    <view class="items">
+      <text> 体重：</text>
+      <input class="weightdata inputdata" bindinput="weightInput" type="number" value="{{weight}}"></input>kg（千克、公斤）
+      <slider min="30" max="150" step="0.1" class="weigt" bindchange="weightSlider" value="{{weight}}"></slider>
+    </view>
+    <view class="items">
+      <text>身高：</text>
+      <input class="heightdata inputdata" bindinput="heightInput" type="number" value="{{height}}"></input>cm（厘米）
+      <slider min="100" max="250" step="1" class="height" bindchange="heightSlider" value="{{height}}"></slider>
+    </view>
+  </view>
+
+</view>
