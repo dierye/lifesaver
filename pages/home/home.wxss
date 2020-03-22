@@ -12,11 +12,44 @@ button{
   border-radius: 25rpx;
   font-size: 45rpx;
 }
+
+.phone{
+  position:  absolute;
+  right:27rpx;
+  bottom: 20rpx;
+}
+.aid,.police{
+  width: 190rpx;
+  height:100rpx;
+  font-size: 38rpx;
+  text-align: center;
+  line-height: 100rpx;
+  border-radius: 25rpx;
+  background-color:white;
+   box-shadow: 0 0 3px rgb(138, 117, 117);
+   margin:10rpx;
+}
+.aid text::before{
+content: " ";
+display: inline-block;
+height: 40rpx;
+width: 45rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/%E6%95%91%E6%8A%A4%E8%BD%A6.png?sign=c48a74b5918053c5fd31b5126b1bff24&t=1580710000) no-repeat;
+background-size: 100%;
+}
+.police text::before{
+content: " ";
+display: inline-block;
+height: 40rpx;
+width: 45rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/%E8%AD%A6%E8%BD%A6.png?sign=b263f14e058fbe09b5eb6f0199056d3c&t=1580710578) no-repeat;
+background-size: 100%;
+}
 .hurt{
    transform:rotate(-20deg);
   position:  absolute;
   left:37rpx;
-  top: 160rpx;
+  top: 260rpx;
   box-shadow: 0 0 3px rgb(138, 117, 117);
   background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/hurt.png?sign=cd45025f73dc92c3f1cba53afc312d64&t=1578397586");
   background-repeat:no-repeat;
@@ -28,7 +61,7 @@ button{
   transform:rotate(20deg);
   position:  absolute;
   right: 37rpx;
-  top: 160rpx;
+  top: 260rpx;
   box-shadow: 0 0 3px rgb(138, 117, 117);
   background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/medical.png?sign=2325bceffa311fbebe3e208b60e84314&t=1578397600") ;
   background-repeat:no-repeat;
@@ -37,8 +70,8 @@ button{
 }
 .poison{
   position:  absolute;
-  top: 500rpx;
-  left: 235rpx;
+  top: 600rpx;
+  left: 230rpx;
   box-shadow: 0 0 3px rgb(138, 117, 117);
   transform:rotate(45deg);
 }
@@ -64,10 +97,46 @@ button{
   font-size: 35rpx;
   position:  absolute;
   border-radius: 120rpx;
-  top: 326rpx;
+  top: 436rpx;
   left: 278rpx;
   background-image:url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/home/sos.png?sign=3cf1ab456ecf6614486bd5e757c13ecf&t=1578397627");
     background-repeat:no-repeat;
   background-size: contain ;
   color: white;
 }
+    .search{  
+      width: 97%;  
+    }  
+    .search_arr {  
+      border: 1px solid #d0d0d0;  
+      border-radius: 10rpx;  
+      margin-left: 20rpx;  
+    }  
+    .search_arr .input{  
+      margin-left: 60rpx;  
+      height: 60rpx;  
+      border-radius: 5px;  
+    }        
+    /* .sousuo {  
+      margin-left: 15rpx;  
+      width: 15%;  
+      line-height: 150%;  
+      text-align: center;  
+      border: 1px solid #d0d0d0;  
+      border-radius: 10rpx;  
+    }   */
+    .header
+    {  
+      display: flex;  
+      flex-direction: row;
+      margin-top: 15px;
+    }  
+    .searchcion {  
+      margin: 10rpx 10rpx 10rpx 10rpx;  
+      position: absolute;  
+      left:25rpx;  
+      z-index: 2;  
+      width: 20px;  
+      height: 20px;  
+      text-align: center;  
+    }  

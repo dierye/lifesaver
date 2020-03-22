@@ -1,0 +1,31 @@
+/* pages/search_detail/search_detail.wxss */
+.header{
+font-size: 55rpx;
+padding-left: 25rpx;
+}
+.header_detail{
+  font-size: 35rpx;
+  text-indent: 2em;
+  margin:5rpx;
+}
+.concet{
+font-size: 40rpx;
+padding-left: 25rpx;
+  margin:10rpx;
+  font-weight: bold;
+}
+.list_detail{
+    font-size: 35rpx;
+  text-indent: 2em;
+  padding: 5rpx 0;
+  font-weight: normal;
+}
+.concet_detail::before{
+content: " ";
+display: inline-block;
+height: 55rpx;
+width: 45rpx;
+padding-right: 10rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/icons/%E5%8C%BB%E7%96%97%E5%8D%AB%E7%94%9F.png?sign=1d29ad5a8c5a3b0d84835c35751331b5&t=1580542787) no-repeat;
+background-size: 100%;
+}

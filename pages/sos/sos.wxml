@@ -1,0 +1,9 @@
+<!--pages/sos/sos.wxml-->
+<view class="header">
+<text>拨打电话直接点击数字 \n 取消返回主页面</text>
+</view>
+<view class="body">
+<button  bindtap="freeTell" class='countDown'>{{countDownNum}}</button>
+<button bindtap="cancelBtn" class="cancel" >取消</button>
+</view>
+

@@ -1,4 +1,6 @@
 // pages/community/community.js
+const DB = wx.cloud.database().collection("bindList")
+let name=""
 Page({
 
   /**
@@ -6,12 +8,32 @@ Page({
    */
   data: {
 
+    arr:[],
+    url: ""
   },
 
   /**
    * 生命周期函数--监听页面加载
    */
   onLoad: function (options) {
+    var that = this;
+    console.log(options)
+    name = options.val
+    console.log(name)
+      wx.setNavigationBarTitle({
+        title: name
+      })
+    DB.where({
+      name: name
+    }).get({
+      success(res) {
+        console.log(res.data)
+        that.setData({
+          arr: res.data,
+          url: res.data[0].url
+        })
+      }
+    })
 
   },
 

@@ -1,0 +1,16 @@
+/* pages/hurt/hurt.wxss */
+.list_detail{
+border-bottom: 1px solid rgb(214, 212, 212);
+font-size: 40rpx;
+text-align:center;
+padding:10rpx 0;
+}
+.list_detail::before{
+content: " ";
+display: inline-block;
+height: 45rpx;
+width: 45rpx;
+padding-right: 10rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/icons/%E5%BA%94%E6%80%A5%E6%95%91%E6%8F%B4.png?sign=1d2dfe57626991c778cabfb98505519d&t=1580456340) no-repeat;
+background-size: 100%;
+}

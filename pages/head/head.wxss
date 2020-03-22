@@ -2,23 +2,44 @@ page{
   background-image: url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/b.jpg?sign=2778343711c30d618f36467372904b57&t=1578397319");
   background-size: 100% ;
 }
+
+.vid{
+  width: 680rpx;
+  margin: 5px auto;
+  height:400rpx;
+}
+text{
+  font-size:38rpx;
+  padding-left: 25rpx;
+  margin:10rpx;
+  font-weight: bold;
+  display: block;
+}
+text::before{
+content: " ";
+display: inline-block;
+height: 47rpx;
+width: 45rpx;
+margin-right: 15rpx;
+background: url(https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/bindup/%E5%AD%A6%E4%B9%A0.png?sign=d026aa0e7c4eea25dc76db45c39f8b1e&t=1580706796) no-repeat;
+background-size: 100%;
+}
 .pic{
-  width:350px;
-  height: 200px;
-   background-repeat:no-repeat;
-    background-size: 100% ;
-    box-shadow: 0 0 3px rgb(138, 117, 117);
-     position:  absolute;
-     margin: 5px;
-  
-   top: 20px;
-  background-image: url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/lijunzhuo/bindup/head/head1.jpg?sign=a352fc3572ea110dde6e0fb956fa9cd9&t=1578397375");
+  width:680rpx;
+  height: 400rpx;
+  box-shadow: 0 0 3px rgb(138, 117, 117);
+  margin: 5px auto;
+
+}
+.concet{
+font-size: 40rpx;
+padding-left: 25rpx;
+  margin:15rpx;
+  font-weight: bold;
 }
 .tex{
- 
-    background-size: 100% ; 
-     position:  absolute;
-   right:2px;
-   top: 230px;
-   text-align: center;
+   font-size: 40rpx;
+  text-indent: 2em;
+  padding: 5rpx 0;
+  font-weight: normal;
 }

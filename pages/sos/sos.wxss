@@ -1,0 +1,52 @@
+/* pages/sos/sos.wxss */
+page{
+  height:100%;
+  background-color: red; 
+}
+.header{
+  color: white;
+  font-size: 40rpx;
+  width: 65%;
+  margin:0 auto;
+  text-align: center;
+  margin-top: 40rpx;
+}
+.header::before{
+content: " ";
+display: block;
+height: 55rpx;
+width: 45rpx;
+padding-right: 10rpx;
+background: url("https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/icons/%E8%AD%A6%E5%91%8A%20(1).png?sign=7a4f30f4639928e22032850a9b64f2ae&t=1580702146") no-repeat;
+background-size: 100%;
+}
+.countDown{
+  width:220rpx;
+  height:220rpx;
+  line-height:200rpx;
+  font-size: 55rpx;
+  position:  absolute;
+  border-radius: 120rpx;
+  top: 286rpx;
+  left: 278rpx;
+  background-size: contain ;
+  color: white;
+  background-color: rgb(255, 0, 0);
+  border:2px solid white;
+  box-shadow: 1px 1px 5px #888888;
+}
+.cancel{
+  width:200rpx;
+  height:200rpx;
+  line-height:180rpx;
+  font-size: 55rpx;
+  position:  absolute;
+  border-radius: 150rpx;
+  top: 586rpx;
+  left: 285rpx;
+  background-size: contain ;
+  color: red;
+  background-color: rgb(252, 248, 248,0.8) ;
+  border:2px solid white;
+  box-shadow: 1px 1px 5px #888888;
+}

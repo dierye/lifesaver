@@ -1,0 +1,6 @@
+<!--pages/hurt/hurt.wxml-->
+<view class="list">
+<view wx:for="{{arr}}" >
+<view data-text="{{item.name}}" bindtap="bindtapFunc"  class="list_detail">{{item.name}}</view>
+</view>
+</view> 

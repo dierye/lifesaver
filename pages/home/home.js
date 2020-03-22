@@ -1,66 +1,111 @@
 // pages/community/community.js
+//input.js
 Page({
-
-  /**
-   * 页面的初始数据
-   */
   data: {
+    focus: false,
+  },
+  longPress: function () {
+
+    wx.makePhoneCall({
+
+      phoneNumber: '18324611668',
+
+    })
+  },
+  /*touchStart: function (e) {
+
+    var that = this;
+
+    that.setData({
+
+      touchStart: e.timeStamp
+
+    })
+
+  },
+ 
+  touchEnd: function (e) {
+
+    var that = this;
+
+    that.setData({
+
+      touchEnd: e.timeStamp
+
+    })
 
   },
 
-  /**
-   * 生命周期函数--监听页面加载
-   */
-  onLoad: function (options) {
+  pressTap: function () {
 
+    var that = this;
+
+    var touchTime = that.data.touchEnd - that.data.touchStart;
+
+    if (touchTime > 1000) { //自定义长按时长，单位为ms
+
+      wx.showModal({
+
+        title: '警告️',
+
+        content: '你将清空小程序本地所有缓存！',
+
+        success: function (res) {
+
+          if (res.confirm) {
+
+            wx.clearStorageSync();
+
+          }
+
+        }
+
+      })
+
+     }
+
+  },*/
+  bindtapBtn: function (e) {
+
+    console.log(e.currentTarget.dataset.text)
+    var that = this;
+    console.log(e.currentTarget.dataset.text)
+    wx.navigateTo({
+
+      url: '../../pages/hurt/hurt?val=' + e.currentTarget.dataset.text
+    })
   },
-
-  /**
-   * 生命周期函数--监听页面初次渲染完成
-   */
-  onReady: function () {
-
+  /*hurtBtn: function (options) {
+    wx.navigateTo({
+      url: '../hurt/hurt',
+    })
+  },*/
+  input_search: function (options) {
+    wx.navigateTo({
+      url: '../search/search',
+    })
   },
-
-  /**
-   * 生命周期函数--监听页面显示
-   */
-  onShow: function () {
-
+  sosBtn: function (options) {
+    wx.navigateTo({
+      url: '../sos/sos',
+    })
   },
+  policeBtn: function () {
 
-  /**
-   * 生命周期函数--监听页面隐藏
-   */
-  onHide: function () {
+    wx.makePhoneCall({
 
-  },
+      phoneNumber: '110',
 
-  /**
-   * 生命周期函数--监听页面卸载
-   */
-  onUnload: function () {
+    })
 
-  },
+  }, 
+  aidBtn: function () {
 
-  /**
-   * 页面相关事件处理函数--监听用户下拉动作
-   */
-  onPullDownRefresh: function () {
+    wx.makePhoneCall({
 
-  },
+      phoneNumber: '120',
 
-  /**
-   * 页面上拉触底事件的处理函数
-   */
-  onReachBottom: function () {
-
-  },
-
-  /**
-   * 用户点击右上角分享
-   */
-  onShareAppMessage: function () {
+    })
 
   }
 })

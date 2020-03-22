@@ -14,7 +14,12 @@
     "pages/toAED/AEDmap/AEDmap",
     "pages/toAED/AEDuse/AEDuse",
     "pages/toAED/newAED/newAED",
-    "pages/analyse/analyse"
+    "pages/analyse/analyse",
+    "pages/search/search",
+    "pages/search_detail/search_detail",
+    "pages/hurt/hurt",
+    "pages/sos/sos",
+    "pages/medical/medical"
   ],
   "permission": {
     "scope.userLocation": {
