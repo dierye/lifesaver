@@ -1,0 +1,7 @@
+<!--pages/analyse/report/report.wxml-->
+<view class="container">
+  <text class="title">您可以在这里查看您使用本小程序以来记录的每一天的BMI指数和体重变化,点击节点查看详细数值。</text>
+  <ec-canvas id="BMIchart" canvas-id="mychart-line" ec="{{ BMIec }}"></ec-canvas>
+  <ec-canvas id="weightchart" canvas-id="mychart-line" ec="{{ weightec }}"></ec-canvas>
+  <image src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/images/BMI/BMIstandard.png" mode="widthFix"></image>
+</view>

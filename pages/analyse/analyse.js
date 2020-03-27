@@ -30,7 +30,11 @@ Page({
     bodySexUrls: [],
     saveflag: false //是否保存数据到数据库中
   },
-
+  toReportPage(){
+    wx.navigateTo({
+      url: './report/report',
+    })
+  },
   /**
    * 生命周期函数--监听页面加载
    */
@@ -88,7 +92,7 @@ Page({
   },
   weightSlider(e) {
     this.setData({
-      weight: e.detail.value.toFixed(2)
+      weight: parseFloat (e.detail.value.toFixed(2) ) 
     })
   },
   heightSlider(e) {

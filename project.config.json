@@ -73,15 +73,15 @@
 				},
 				{
 					"id": -1,
-					"name": "pages/toAED/newAED/newAED",
-					"pathName": "pages/toAED/newAED/newAED",
+					"name": "pages/analyse/analyse",
+					"pathName": "pages/analyse/analyse",
 					"query": "",
 					"scene": null
 				},
 				{
 					"id": -1,
-					"name": "pages/analyse/analyse",
-					"pathName": "pages/analyse/analyse",
+					"name": "pages/analyse/report/report",
+					"pathName": "pages/analyse/report/report",
 					"query": "",
 					"scene": null
 				}

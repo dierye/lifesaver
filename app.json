@@ -19,7 +19,8 @@
     "pages/search_detail/search_detail",
     "pages/hurt/hurt",
     "pages/sos/sos",
-    "pages/medical/medical"
+    "pages/medical/medical",
+    "pages/analyse/report/report"
   ],
   "permission": {
     "scope.userLocation": {

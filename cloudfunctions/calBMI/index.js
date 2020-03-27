@@ -21,7 +21,7 @@ exports.main = async(event, context) => {
   }
   //代表运算返回值，1、2、3、4分别对应偏瘦、健康、超重、肥胖
   var result = 0;
-  var BMIdata = (10000 * weight / (height * height)).toFixed(2); //计算BMI
+  var BMIdata = parseFloat((10000 * weight / (height * height)).toFixed(2)); //计算BMI,结果取小数点后两位
   if (BMIdata >= 0 && BMIdata < 18.5) {
     returnMsg = advices.thinnish;
     result = 1;

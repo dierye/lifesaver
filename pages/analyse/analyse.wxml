@@ -43,5 +43,5 @@
       <slider min="100" max="250" step="1" class="height" bindchange="heightSlider" value="{{height}}"></slider>
     </view>
   </view>
-
+  <view class="showreport" bindtap="toReportPage">查看近期分析记录</view>
 </view>
