@@ -1,0 +1,64 @@
+<!--pages/aid_news/aid_news.wxml-->
+<view class="aid_title">
+  <view class="news_push">
+    <text>{{text0}}</text>
+  </view>
+
+  <!-- 滚动部分 -->
+  <view class='scroll'>
+    <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_title/round-g.gif?sign=fe7919e4a8ff8193f74515cd09ba531e&t=1584243800"></image>
+    <view class="swiperview swiper-position">
+      <swiper class="swiperitem" indicator-dots="true" autoplay="{{autoplay}}" vertical="true" circular="true">
+        <block wx:for="{{rollData}}"wx:key="key" >
+          <swiper-item>
+            <text class="swiper-txt">{{item.broadcast}}</text>
+          </swiper-item>
+        </block>
+      </swiper>
+    </view>
+  </view>
+</view>
+
+<!-- 轮播图 -->
+<view class='swiper'>
+ <swiper indicator-dots="{{indicatorDots}}" vertical="{{vertical}}" autoplay="{{autoplay}}" duration="{{duration}}" interval='{{interval}}'indicator-active-color="#007aff" bindchange="bindchange" circular="{{circular}}" style="height:{{imgheights[current]}}rpx;">
+  <block wx:for="{{imgUrls}}" wx:key="index">
+    <swiper-item>
+      <image src="{{item}}" data-id='{{index}}' class="slide-image" mode="widthFix" bindload="imageLoad" />
+    </swiper-item>
+  </block>
+ </swiper>
+</view>
+
+<!-- 新闻内容列表 -->
+<view class="aid_newsC">
+<view wx:for="{{news}}" wx:key="key" bindtap="toNewsDetail" data-id="{{item.id}}" class="aid_newslink">
+<!-- <navigator url="../aid_news_detail/aid_news_detail?id={{item.id}}" class="aid_newslink" wx:for="{{news}}" wx:key="{{index}}"> -->
+     <!-- 分割线 -->
+    <view class="divLine"></view>
+    <view class="aid_newsC2">
+      <!-- 加载图片 -->
+      <view class="aid_newsC2_IMG">
+        <image src="{{item.imgSrc}}" class="aid_newsC2_image"></image>
+      </view>
+      <!-- 加载文字 -->
+      <view class="aid_newsC2_TEXT">
+        <text>{{item.desc}}</text>
+        <!-- 加载时间、浏览 -->
+      <view class="aid_newsC2_bottom">
+        <text decode="{{true}}">日期：{{item.Date}} &nbsp;&nbsp;浏览:{{item.Browse}}</text>
+      </view>
+      </view>
+    </view>
+<!-- </navigator> -->
+</view>
+
+</view>
+
+<!-- <view class='a' wx:for="{{news}}"> -->
+    <!--index为每个数据对应的下标-->
+    <!-- <view >序号：{{index+1}}</view> -->
+    <!--item就相当于数组名+下标的结合体，适用于调用数组所有数据-->
+    <!-- <view>{{item.desc}}</view>
+    
+</view> -->

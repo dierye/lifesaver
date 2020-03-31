@@ -24,6 +24,10 @@
     "pages/analyse/report/report",
     "pages/userInfo/personaldata/personaldata",
     "pages/userInfo/answerrecord/answerrecord",
+    "pages/aid_news/aid_news",
+    "pages/aid_knowledge/aid_knowledge",
+    "pages/aid_game/aid_game",
+    "pages/aid_news_detail/aid_news_detail",
     "pages/userInfo/mycollection/mycollection"
   ],
   "permission": {

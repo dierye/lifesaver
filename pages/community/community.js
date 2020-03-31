@@ -66,5 +66,23 @@ Page({
    */
   onShareAppMessage: function () {
 
-  }
+  },
+// 跳转到急救知识辟谣界面
+  aidKnowledge: function (options) {
+  wx.navigateTo({
+    url: '../aid_knowledge/aid_knowledge',
+  })
+},
+// 跳转到急救新闻播报界面
+  aidNews: function (options) {
+    wx.navigateTo({
+      url: '../aid_news/aid_news',
+    })
+  },
+  // 跳转到急救模拟游戏界面
+  aidGame: function (options) {
+    wx.navigateTo({
+      url: '../aid_game/aid_game',
+    })
+  },
 })

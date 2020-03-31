@@ -1,0 +1,78 @@
+/* <!-- 文章主体 --> */
+.body{
+  margin: 15rpx 20rpx 15rpx 20rpx;
+}
+/* <!-- 文章标题 --> */
+.header{
+  text-align: left;
+  font-size: 40rpx;
+  
+}
+/* <!-- 文章作者等 --> */
+.nav{
+  margin:30rpx 0rpx; 
+  display: flex;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.nav_date{
+  color: #a19f9f;
+}
+.nav_author{
+  margin-left: 20rpx;
+  color: #a19f9f;
+}
+/* <!-- 文章主体内容 --> */
+.content{
+  text-indent: 2em;
+  font-size: 35rpx;
+  font-weight: 550;
+  font-family: 宋体;
+  color:#585757;
+  line-height: 48rpx;
+}
+.list_detail{
+
+}
+ .zonghe{
+  flex-flow: row;
+  display: flex;
+  margin-top: 25rpx;
+  margin-bottom: 10rpx;
+  text-align: center;
+  vertical-align: middle;
+}
+.zonghe image{
+  width: 50rpx;
+  height: 50rpx;
+}
+.likeNum{
+  width: 30%;
+  text-align: center;
+  height: 100%;
+}
+.Browse{
+  width: 40%;
+  text-align: center;
+  height: 100%;
+}
+.share{
+  width: 30%;
+  text-align: center;
+  height: 100%;
+}
+.tip{
+  font-size: 50rpx;
+  margin-top: 30rpx;
+  color: goldenrod;
+}
+.pinglunItem{
+  border-bottom: 2px solid gainsboro;
+  margin-left: 50rpx;
+  margin-top: 30rpx;
+}
+.input{
+  border: 2px solid gainsboro;
+  margin-top: 130rpx;
+  margin-bottom: 60rpx;
+}

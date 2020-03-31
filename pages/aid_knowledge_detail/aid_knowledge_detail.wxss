@@ -1,0 +1,86 @@
+.aid_knowledge_detail{
+  margin: 15rpx 10rpx 25rpx 10rpx; 
+}
+.title{
+  text-align: center;
+  font-size: 43rpx;
+  font-weight: 550;
+  margin-bottom: 30rpx;
+}
+
+.rumor_desc{
+  margin-top: 10rpx;
+  margin-bottom: 30rpx;
+  text-indent: 2em;
+  line-height: 60rpx;
+  /* font-family: ; */
+  font-size: 35rpx;
+  font-weight: 500;
+}
+.doubt_desc{
+  margin-top: 10rpx;
+  margin-bottom: 30rpx;
+  text-indent: 2em;
+  line-height: 60rpx;
+  font-family: 宋体;
+  font-size: 35rpx;
+  font-weight: 550;
+}
+.suggest{
+  margin-top: 10rpx;
+  margin-bottom: 30rpx;
+  text-indent: 2em;
+  line-height: 60rpx;
+  font-family: 宋体;
+  font-size: 40rpx;
+  font-weight: 650;
+}
+
+.tongyi{
+  font-size: 41rpx;
+  font-weight: 550;
+  font-style: italic;
+  color: rgb(27, 182, 27);
+}
+.zonghe{
+  flex-flow: row;
+  display: flex;
+  margin-top: 25rpx;
+  margin-bottom: 10rpx;
+  text-align: center;
+  vertical-align: middle;
+}
+.zonghe image{
+  width: 50rpx;
+  height: 50rpx;
+}
+.favoriteNum{
+  width: 30%;
+  text-align: center;
+  height: 100%;
+}
+.comment{
+  width: 40%;
+  text-align: center;
+  height: 100%;
+}
+.share{
+  width: 30%;
+  text-align: center;
+  height: 100%;
+}
+.tip{
+  margin-top: 30rpx;
+  font-size: 50rpx;
+  color: goldenrod;
+}
+.comment_input{
+  border: 2px solid gainsboro;
+  margin-top: 150rpx;
+  margin-bottom: 60rpx;
+}
+.commentItem{
+  border-bottom: 2px solid gainsboro;
+  margin-left: 50rpx;
+  margin-top: 30rpx;
+}

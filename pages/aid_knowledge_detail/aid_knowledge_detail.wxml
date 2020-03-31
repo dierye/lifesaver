@@ -1,0 +1,49 @@
+<!--pages/aid_knowledge_detail/aid_knowledge_detail.wxml-->
+<view class="aid_knowledge_detail" wx:for="{{aid_knowledge}}" wx:key="key">
+  <view class="title">
+    <text>{{item.title}}</text>
+  </view>
+  <text class="tongyi">谣言：</text>
+  <view class="rumor_desc" wx:for="{{rumor_desc}}" wx:key="key">
+    <text>{{item}}</text>
+  </view>
+  
+  <view class="doubt_desc" wx:for="{{doubt_desc}}" wx:key="key">
+    <text>{{item}}</text>
+  </view>
+  <text class="tongyi">建议：</text>
+  <view class="suggest" wx:for="{{suggest}}" wx:key="key">
+    <text>{{item}}</text>
+  </view>
+  <view class="footer">
+    <view class="zonghe">
+        <view class="favoriteNum">
+          <image src="{{imgSmooth}}" bindtap="clicksmooth"></image>
+          <text>{{item.favoriteNum}}</text>
+        </view>
+      
+        <view class="comment">
+          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E8%AF%84%E8%AE%BA.png?sign=4ded74ea0fa314eee5b7a12171e1c1a9&t=1585573456"></image>
+          
+          <text>{{item.commentNum}}</text>
+        </view>
+        
+        <view class="share">
+          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E5%88%86%E4%BA%AB.png?sign=5be9b18e13aa87723acc97a73e579401&t=1585573474"></image>
+        </view>
+        
+      </view>
+      <view class="pinglunqu">
+        <view class="tip">评论区</view>
+        <block wx:for="{{item.comment}}" wx:key="key">
+            <view class="commentItem">
+              <text>{{item.name}}发表评论：</text>
+              <text>{{item.content}}</text>
+            </view>
+          </block>
+          <!-- 发表评论 -->
+          <input class="comment_input" placeholder="请输入评论内容" bindinput="getComment" value="{{content}}"></input>
+          <button type="primary" bindtap="fabiao">发表评论</button>
+      </view>
+  </view>
+</view>

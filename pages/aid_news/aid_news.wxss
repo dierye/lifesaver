@@ -1,0 +1,111 @@
+/* pages/aid_news/aid_news.wxss */
+/* 轮播图大小设置 */
+.swiper image {
+ width: 100%;
+ height: 100%;
+ /* margin: 20rpx 20rpx 20rpx 20rpx; */
+}
+
+/* 新闻推送 */
+.aid-title {
+  display: flex;
+  align-items: center;
+  margin: 20rpx 20rpx 20rpx 20rpx;
+  background-color: #fff;
+}
+.news_push {
+  display: flex;
+  flex: 1;
+  font-size: 40rpx;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+  color: #fff;
+  border-radius: 10rpx;
+  padding:10rpx;
+}
+
+/* 滚动 */
+.scroll {
+  position: relative;
+  overflow: hidden;
+  height: 80rpx;
+  background-color: white;
+  border-bottom: solid #f8f8f8 1px;
+}
+
+.scroll image {
+  width: 50rpx;
+  height: 50rpx;
+  float: left;
+  margin: 18rpx 0 0 15rpx;
+}
+
+.scroll .swiper-position {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  height: 80rpx;
+  width: 100%;
+  overflow: hidden;
+}
+/* 轮播图 */
+.swiperitem {
+  height: 100%;
+  margin-left: 2rem;
+}
+
+.swiperview .wx-swiper-dots {
+  display: none;
+}
+
+.swiper-txt {
+  font-size: 30rpx;
+  color: #b0b0b0;
+  line-height: 88rpx;
+}
+
+/* 新闻主体 */
+.aid_newsC{
+  /*上、右、下、左*/
+  margin: 20rpx 10rpx 25rpx 10rpx; 
+}
+/*分割线样式*/
+.divLine{
+  background: rgb(199, 201, 196);
+  width: 100%;
+  height: 3rpx;
+}
+.aid_newsC2{
+  height: 190rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  /* align-items: center; */
+  justify-content: center; 
+
+}
+/* 图片样式 */
+.aid_newsC2_IMG{
+  padding-top: 15rpx;
+}
+.aid_newsC2_image{
+  width: 200rpx;
+  height: 160rpx;
+}
+/* 文字样式 */
+.aid_newsC2_TEXT{
+  padding-top: 16rpx;
+  padding-left: 15rpx;
+  /* text-indent: 2em; */
+  font-size: 32rpx;
+}
+/* 底部文字 */
+.aid_newsC2_bottom{
+  padding-top: 15rpx;
+  font-size: 22rpx;
+  color: #a19f9f;
+  /* padding-bottom: 10rpx; */
+  
+}
