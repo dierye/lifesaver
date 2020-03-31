@@ -12,6 +12,6 @@
 </view>
 <view bindtap="StartButton" class="usermotto">
       <view class="button-sp-area">
-        <button class="weui-btn" type="default" plain="true">开始</button>
+        <button class="weui-btn" type="primary" plain="true">开始</button>
       </view>
 </view>

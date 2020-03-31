@@ -14,8 +14,8 @@ button{
   margin-top: 40rpx;
   padding-bottom: 0;
   border: 2rpx solid #aaa;
-  box-shadow:0 6rpx 10rpx 2rpx #ffb12a99;/*for Android*/
-  -webkit-box-shadow:0px 3px 5px 1px #ffb12a99;/*for IOS*/
+  box-shadow:0 6rpx 10rpx 2rpx rgba(255, 177, 42, 0.549);/*for Android*/
+  -webkit-box-shadow:0px 3px 5px 1px rgba(255, 177, 42, 0.6);/*for IOS*/
 }
 .btns text{
   font-size: 32rpx;
@@ -29,6 +29,7 @@ button{
 .btns{
   margin: 0 auto;
   text-align: center;
+  padding-top: 80rpx;
 }
 /*
 button{

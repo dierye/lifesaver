@@ -1,0 +1,21 @@
+<!--pages/userInfo/answerrecord/answerrecord.wxml-->
+<view class="container">
+  <view class="line1">
+    你的总答题次数：{{answertime}}
+  </view>
+  <view class="line2">
+    <view class="pass">
+      <view>通过次数</view>
+      <view class="passtime">{{passtime}}</view>
+    </view>
+    <view class="top">
+      <view>历史最高分</view>
+      <view class="topscore">{{topscore}}</view>
+    </view>
+  </view>
+  <view class="circle">
+    <view class="passrate">{{passrate}}<text>%</text></view>
+    <view class="txt">通过率</view>
+    </view>
+    <view class="goto" bindtap="toAnswer">前往答题</view>
+</view>

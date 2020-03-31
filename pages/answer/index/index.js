@@ -9,7 +9,7 @@ Page({
 
   },
   StartButton: function(){
-    wx.navigateTo({
+    wx.redirectTo({
       url: '../QandA/QandA'
     })
   },

@@ -39,7 +39,6 @@ page{
 }
 .weui-btn{
   width: 70%;
-  color: gray;
 }
 .usermotto{
   margin-top: 150rpx;

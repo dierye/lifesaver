@@ -20,7 +20,11 @@
     "pages/hurt/hurt",
     "pages/sos/sos",
     "pages/medical/medical",
-    "pages/analyse/report/report"
+    "pages/aboutus/aboutus",
+    "pages/analyse/report/report",
+    "pages/userInfo/personaldata/personaldata",
+    "pages/userInfo/answerrecord/answerrecord",
+    "pages/userInfo/mycollection/mycollection"
   ],
   "permission": {
     "scope.userLocation": {

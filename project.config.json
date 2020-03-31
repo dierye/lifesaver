@@ -4,14 +4,17 @@
 		"ignore": []
 	},
 	"setting": {
-		"urlCheck": true,
+		"urlCheck": false,
 		"es6": true,
 		"enhance": true,
 		"postcss": true,
 		"minified": true,
 		"newFeature": true,
+		"coverView": true,
 		"nodeModules": true,
 		"autoAudits": false,
+		"showShadowRootInWxmlPanel": true,
+		"scopeDataCheck": false,
 		"checkInvalidKey": true,
 		"checkSiteMap": true,
 		"uploadWithSourceMap": true,
@@ -22,7 +25,7 @@
 		}
 	},
 	"compileType": "miniprogram",
-	"libVersion": "2.10.2",
+	"libVersion": "2.10.3",
 	"appid": "wx9f21a5a77d3d27b8",
 	"projectname": "LifeSaver",
 	"debugOptions": {
@@ -83,6 +86,12 @@
 					"name": "pages/analyse/report/report",
 					"pathName": "pages/analyse/report/report",
 					"query": "",
+					"scene": null
+				},
+				{
+					"id": -1,
+					"name": "pages/userInfo/answerrecord/answerrecord",
+					"pathName": "pages/userInfo/answerrecord/answerrecord",
 					"scene": null
 				}
 			]
