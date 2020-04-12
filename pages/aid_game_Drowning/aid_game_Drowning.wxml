@@ -1,0 +1,151 @@
+<view class="body" wx:for="{{aid_game_Drowning}}" wx:key="key">
+  <view class="1">
+    <view class="dialogue1">
+      <view class="talk_img">
+        <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+      </view>
+      <!-- 气泡对话框 -->
+      <view class="arrow_box_position">
+        <view class="arrow_box">
+          <view class="logo">
+            <text>{{item.solution_title}}\n</text>
+            <text bindtap="solution1" style="color:#EE4000;"> {{item.solution1}}\n</text>
+            <text bindtap="solution2" style="color:#EE4000;"> {{item.solution2}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="11" hidden="{{h_solution1}}">
+      <!-- 分割线 -->
+      <view class="divLine" hidden="{{h_solution1}}"></view>
+      <!--solution -->
+      <view class="dialogue1">
+        <view class="talk_img">
+          <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+        </view>
+        <view class="arrow_box">
+          <view class="logo">
+            <text>{{item.situation_title}}\n</text>
+            <text bindtap="situation1" style="color:#EE4000;">{{item.situation1}}\n</text>
+            <text bindtap="situation2" style="color:#EE4000;">{{item.situation2}}</text>
+          </view>
+        </view>
+      </view>
+      <view class="111">
+        <view class="dialogue1" hidden="{{h_situation1}}">
+          <view class="talk_img">
+            <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+          </view>
+          <view class="arrow_box">
+            <text class="logo">{{item.h_situation1}}</text>
+          </view>
+        </view>
+      </view>
+      <view class="112">
+        <view class="dialogue1" hidden="{{h_situation2}}">
+          <view class="talk_img">
+            <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+          </view>
+          <view class="arrow_box">
+            <text class="logo">{{item.h_situation2}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="12" hidden="{{h_solution2}}">
+    <!-- 分割线 -->
+    <view class="divLine" hidden="{{h_solution2}}"></view>
+    <view class="dialogue1">
+      <view class="talk_img">
+        <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+      </view>
+      <view class="arrow_box">
+        <view class="logo">
+          <text>{{item.Happening_title}}\n</text>
+          <text bindtap="Happening1" style="color:#EE4000;">{{item.Happening1}}\n</text>
+          <text bindtap="Happening2" style="color:#EE4000;">{{item.Happening2}}\n</text>
+          <text bindtap="Happening3" style="color:#EE4000;">{{item.Happening3}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="121">
+      <!-- 分割线 -->
+      <view class="divLine" hidden="{{h_Happening1}}"></view>
+      <view class="rectangle_box_position" hidden="{{h_Happening1}}">
+        <view class="rectangle_box" wx:for="{{hide_Happening1}}" wx:key="key">
+        <view class="rectangle_logo"><text>{{item}}</text></view>
+        </view>
+      </view>
+    </view>
+    <view class="122">
+      <!-- 分割线 -->
+      <view class="divLine" hidden="{{h_Happening2}}"></view>
+      <view class="rectangle_box_position" hidden="{{h_Happening2}}">
+      <view class="rectangle_box">
+        <text class="rectangle_logo">{{item.h_Happening2}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="123" hidden="{{h_Happening3}}">
+      <!-- 分割线 -->
+      <view class="divLine" hidden="{{h_Happening3}}"></view>
+      <view class="rectangle_box_position">
+        <view class="rectangle_box">
+          <text class="rectangle_logo">{{item.h_Happening3}}</text>
+          <text bindtap="reaction1" class="logo" style="color:#EE4000;">1.有反应，有呼吸有脉搏\n</text>
+          <text bindtap="reaction2" class="logo" style="color:#EE4000;">2.没有反应，有呼吸有脉搏\n</text>
+          <text bindtap="reaction3" class="logo" style="color:#EE4000;">3.没有反应，没有呼吸有脉搏\n</text>
+          <text bindtap="reaction4" class="logo" style="color:#EE4000;">4.没有反应，没有呼吸没有脉搏</text>
+        </view>
+      </view>
+      <view class="1231">
+        <view class="dialogue1" hidden="{{h_reaction1}}">
+          <view class="reaction_talk_img">
+              <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+          </view>
+          <view class="arrow_box">
+            <view wx:for="{{hide_reaction1}}" wx:key="key">
+              <text class="logo">{{item}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+      <view class="1232">
+        <view class="dialogue1" hidden="{{h_reaction2}}">
+          <view class="reaction_talk_img">
+              <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+          </view>
+          <view class="arrow_box">
+            <view wx:for="{{hide_reaction2}}" wx:key="key">
+              <text class="logo">{{item}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+      <view class="1233">
+        <view class="dialogue1" hidden="{{h_reaction3}}">
+          <view class="reaction_talk_img">
+              <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+          </view>
+          <view class="arrow_box">
+            <view wx:for="{{hide_reaction3}}" wx:key="key">
+              <text class="logo">{{item}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+      <view class="1234">
+        <view class="dialogue1" hidden="{{h_reaction4}}">
+          <view class="reaction_talk_img">
+              <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_Drowning/aid_game_drowning1.jpg?sign=e068d55bd310114553c53de9b1a96a1b&t=1585907764"></image>
+          </view>
+          <view class="arrow_box">
+            <text class="logo">{{item.h_reaction4}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+    </view>
+  </view> 
+</view>

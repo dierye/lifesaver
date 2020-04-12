@@ -1,0 +1,168 @@
+<view class="body" wx:for="{{aid_game_ElectricShock}}" wx:key="key">
+  <view class="rectangle_box_position">
+    <view class="rectangle_box">
+      <text class="rectangle_logo">{{item.electric_title}}</text>
+      <view class="img_all">
+        <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/1.jpg?sign=b64157d7d0a2af587933836180b033d4&t=1586678620"></image>
+      </view>
+    </view>
+  </view>
+  <!-- 分割线 -->
+  <view class="divLine"></view>
+  <view class="1">
+    <view class="dialogue1">
+      <view class="talk_img">
+          <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+      </view>
+        <view class="arrow_box_position">
+          <view class="arrow_box">
+            <view class="logo">
+              <text style="font-size:40rpx;">如果你周围有触电的人，你首先会怎么做？</text>
+              <text bindtap="electric_turnoff" style="color:#EE4000;">1.首先关掉电源</text>
+              <text bindtap="electric_save" style="color:#EE4000;">2.直接去救人</text>
+            </view>
+          </view>
+        </view>
+    </view>
+    <view class="11" hidden="{{helectric_turnoff}}">
+      <view class="rectangle_box_position">
+        <view class="rectangle_box">
+          <text class="rectangle_logo">{{item.helectric_turnoff}}</text>
+          <view class="img_all">
+            <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/2.jpg?sign=80d90231804cc069beed2feed8ee743d&t=1586681509"></image>
+          </view>
+        </view>
+      </view>
+      <view class="111">
+        <!-- 分割线 -->
+        <view class="divLine"></view>
+        <view class="dialogue1">
+          <view class="talk_img">
+              <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+          </view>
+            <view class="arrow_box_position">
+              <view class="arrow_box">
+                <view class="logo">
+                  <text style="font-size:40rpx;">倘若触电的人倒在漏电的机器上，你会怎么做？</text>
+                  <text bindtap="electric_tool" style="color:#EE4000;">1.找工具将触电者拉开</text>
+                  <text bindtap="electric_hand" style="color:#EE4000;">2.用手去拉触电者</text>
+                </view>
+              </view>
+            </view>
+        </view>
+      </view>
+      <view class="111_1" hidden="{{helectric_tool}}">
+        <view class="rectangle_box_position">
+          <view class="rectangle_box">
+            <text class="rectangle_logo">{{item.helectric_tool}}</text>
+            <view class="img_all">
+              <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/3.jpg?sign=ee2c3327d3dd73541c687cc4467d96a5&t=1586697457"></image>
+            </view>
+          </view>
+        </view>
+        <!-- 分割线 -->
+        <view class="divLine"></view>
+        <view class="dialogue1">
+            <view class="talk_img">
+                <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+            </view>
+              <view class="arrow_box_position">
+                <view class="arrow_box">
+                  <view class="logo">
+                    <text style="font-size:40rpx;">当触电者脱离电源后，，你应该怎么做？</text>
+                    <text bindtap="electric_noonlookers" style="color:#EE4000;">1.不让其他人围观</text>
+                    <text bindtap="electric_onlookers" style="color:#EE4000;">2.立刻围观上去查看伤情</text>
+                  </view>
+                </view>
+              </view>
+          </view>
+        <view class="1111">
+          <view class="1111_1" hidden="{{helectric_noonlookers}}">
+            <view class="rectangle_box_position">
+              <view class="rectangle_box">
+                <text class="rectangle_logo"> {{item.helectric_noonlookers}}</text>
+                <view class="img_all">
+                  <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/4.jpg?sign=8bdf6ef6c61d84b5d3affa92647a1b84&t=1586698481"></image>
+                </view>
+              </view>
+            </view>
+            <view class="11111">
+              <!-- 分割线 -->
+              <view class="divLine"></view>
+              <view class="dialogue1">
+                  <view class="talk_img">
+                      <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+                  </view>
+                    <view class="arrow_box_position">
+                      <view class="arrow_box">
+                        <view class="logo">
+                          <text style="font-size:40rpx;">触电者的情况是否严重？</text>
+                          <text bindtap="electric_noserious" style="color:#EE4000;">并不是很不严重</text>
+                          <text bindtap="electric_serious" style="color:#EE4000;">较为严重</text>
+                          <text bindtap="electric_nobreathe" style="color:#EE4000;">没有呼吸</text>
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                </view>
+                <view class="11111_1" hidden="{{helectric_noserious}}">
+                  <view class="rectangle_box_position">
+                    <view class="rectangle_box">
+                      <text class="rectangle_logo"> {{item.helectric_noserious}}</text>
+                      <view class="img_all">
+                        <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/5.jpg?sign=38f766a0aa340ac599c265b79bf79907&t=1586699513"></image>
+                      </view>
+                    </view>
+                  </view>
+                </view>
+                <view class="11111_2" hidden="{{helectric_nobreathe}}">
+                  <view class="rectangle_box_position">
+                    <view class="rectangle_box">
+                      <text class="rectangle_logo">{{item.helectric_nobreathe}} </text>
+                      <view class="img_all">
+                        <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/6.jpg?sign=d6f60faf5e326e2101e8a3f5d24fa9c8&t=1586699483"></image>
+                      </view>
+                    </view>
+                  </view>
+                </view>
+                <view class="11111_3" hidden="{{helectric_serious}}">
+                  <view class="rectangle_box_position">
+                    <view class="rectangle_box">
+                      <text class="rectangle_logo"> {{item.helectric_serious}}</text>
+                      <view class="img_all">
+                        <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_ElectricShock/7.jpg?sign=d146a9dcca5b27b62371ab9611db78d9&t=1586699470"></image>
+                      </view>
+                    </view>
+                  </view>
+                </view>
+              </view>
+          <view class="1111_2" hidden="{{helectric_onlookers}}">
+            <view class="rectangle_box_position">
+              <view class="rectangle_box">
+                <text class="rectangle_logo">{{item.helectric_onlookers}} </text>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+      <view class="111_2" hidden="{{helectric_hand}}">
+        <view class="rectangle_box_position">
+          <view class="rectangle_box">
+            <text class="rectangle_logo">{{item.helectric_hand}}</text>
+          </view>
+        </view>
+      </view>
+
+    </view>
+
+    <view class="12" hidden="{{helectric_save}}">
+      <!-- 分割线 -->
+      <view class="divLine"></view>
+      <view class="rectangle_box_position">
+        <view class="rectangle_box">
+          <text class="rectangle_logo" style="font-size: 40rpx;">{{item.helectric_save}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

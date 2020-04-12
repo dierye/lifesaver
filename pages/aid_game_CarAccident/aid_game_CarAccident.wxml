@@ -1,0 +1,180 @@
+<view class="body" wx:for="{{aid_game_CarAccident}}" wx:key="key">
+  <view class="rectangle_box_position">
+    <view class="rectangle_box">
+      <text class="rectangle_logo" style="text-align:center;font-size: 40rpx;">发生车祸之后怎样急救\n</text>
+      <text class="rectangle_logo">{{item.car_nav}}</text>
+    </view>
+  </view>
+  <!-- 分割线 -->
+  <view class="divLine"></view>
+  <view class="1">
+    <view class="dialogue1">
+      <view class="talk_img">
+          <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+      </view>
+        <view class="arrow_box_position">
+          <view class="arrow_box">
+            <view class="logo">
+              <text style="font-size:40rpx;">{{item.car_title1}}</text>
+              <text bindtap="car_help" style="color:#EE4000;">1.提供力所能及的帮助</text>
+              <text bindtap="car_left" style="color:#EE4000;">2.事不关己，默默离开</text>
+            </view>
+          </view>
+        </view>
+    </view>
+    <view class="11">
+      <view class="111" hidden="{{hcar_help}}">
+      <!-- 分割线 -->
+      <view class="divLine"></view>
+        <view class="1111">
+        <view class="rectangle_box_position">
+          <view class="rectangle_box">
+            <view class="rectangle_logo">
+            <text style="text-align:center;font-size: 40rpx;">{{item.car_title2}}</text>
+            <text>{{item.car_title2_1}}</text>
+            <text>{{item.car_title2_2}}\n</text>
+            <view class="car_img">
+              <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E9%A6%96%E5%85%88%E5%88%A4%E6%96%AD%E4%BC%A4%E5%91%98%E6%98%AF%E5%90%A6%E8%BF%98%E6%9C%89%E6%84%8F%E8%AF%86.jpg?sign=3186fb060e76dd014b0c6232e0362ab2&t=1586523798"></image>
+            </view>
+            </view>
+          </view>
+        </view>
+        <view class="dialogue1">
+          <view class="talk_img">
+              <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+          </view>
+            <view class="arrow_box_position">
+              <view class="arrow_box">
+                <view class="logo">
+                  <text bindtap="car_no" style="color:#EE4000;font-size:40rpx;line-height:80rpx;">1.没有呼吸和脉搏</text>
+                  <text bindtap="car_yes" style="color:#EE4000;font-size:40rpx;line-height:80rpx;">2.有呼吸和脉搏</text>
+                </view>
+              </view>
+            </view>
+        </view>
+          <view class="11111">
+            <!-- 分割线 -->
+            <view class="divLine" hidden="{{hcar_no}}"></view>
+            <view hidden="{{hcar_no}}" class="rectangle_box_position">
+              <view class="rectangle_box">
+                <view class="rectangle_logo">
+                  <text style="text-align:center;font-size: 40rpx;"></text>
+                  <view wx:for="{{car_title3_1}}" wx:key="key">
+                    <text>{{item}}</text>
+                  </view>
+                  <view class="car_img">
+                    <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E4%BA%BA%E5%B7%A5%E5%91%BC%E5%90%B8%2B%E5%BF%83%E8%84%8F%E6%8C%89%E5%8E%8B.jpg?sign=98fd317f79bf5db986ed11920fc98252&t=1586523832"></image>
+                </view>
+                </view>
+              </view>
+            </view>
+          </view>
+          <view class="11112"> 
+            <view hidden="{{hcar_yes}}">
+              <!-- 分割线 -->
+              <view class="divLine"></view>
+              <view class="dialogue1">
+                <view class="talk_img">
+                <image class="talk" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game.jpg?sign=d7af9ae18ecd474f084863fc3170e5e5&t=1586609440"></image>
+                </view>
+                <view class="arrow_box_position">
+                  <view class="arrow_box">
+                    <view class="logo">
+                      <text style="font-size: 40rpx;">{{item.car_title4}}</text>
+                      <text bindtap="ordinary" style="color:#EE4000;font-size:38rpx;">{{item.car_title41}}</text>
+                      <text bindtap="fracture" style="color:#EE4000;font-size:38rpx;">{{item.car_title42}}</text>
+                      <text bindtap="coma" style="color:#EE4000;font-size:38rpx;">{{item.car_title43}}</text>
+                      <text bindtap="bleeding" style="color:#EE4000;font-size:38rpx;">{{item.car_title44}}</text>
+                    </view>
+                  </view>
+                </view>
+              </view>
+              
+              <view class="11121" hidden="{{hordinary}}">
+              <!-- 分割线 -->
+              <view class="divLine"></view>
+                <view  class="rectangle_box_position">
+                  <view class="rectangle_box">
+                    <view class="rectangle_logo">
+                      <view>{{item.car_title41_1}}\n</view>
+                      <view class="car_img"></view>
+                          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E5%BC%80%E6%94%BE%E6%B0%94%E9%81%93.jpg?sign=cd6a329471e0336f36bb449728ca01a0&t=1586523863"></image>
+                    </view>
+                  </view>
+                </view>
+              </view>
+              <view class="11122" hidden="{{hfracture}}">
+              <!-- 分割线 -->
+              <view class="divLine"></view>
+              <view  class="rectangle_box_position">
+                <view class="rectangle_box">
+                  <view class="rectangle_logo">
+                    <view>{{item.car_title42_1}}\n</view>
+                    <view class="car_img">
+                      <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E5%9B%BA%E5%AE%9A.jpg?sign=290eed5e46efc3ece32c8e46fa5893b8&t=1586523909"></image>
+                </view>
+                  </view>
+                </view>
+              </view>
+              </view>
+              <view class="11123" hidden="{{hcoma}}">
+              <!-- 分割线 -->
+              <view class="divLine"></view>
+                <view  class="rectangle_box_position">
+                  <view class="rectangle_box">
+                    <view class="rectangle_logo">
+                      <view>{{item.car_title43_1}}\n</view>
+                      <view class="car_img">
+                        <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E6%98%8F%E8%BF%B7%E4%BC%A4%E5%91%98%E4%BE%A7%E5%8D%A7.jpg?sign=b365ba759ced2bdd63ab65ccca6fec55&t=1586523944"></image>
+                  </view>
+                    </view>
+                  </view>
+                </view>  
+              </view>
+              <view class="11124" hidden="{{hbleeding}}">
+              <!-- 分割线 -->
+              <view class="divLine"></view>
+                <view  class="rectangle_box_position">
+                  <view class="rectangle_box">
+                    <view class="rectangle_logo">
+                      <view>{{item.car_title44_1}}\n</view>
+                      <view class="car_img">
+                        <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E6%AD%A2%E8%A1%80%E5%8C%85%E6%89%8E.jpg?sign=75cab30e9e3383329956915755b47675&t=1586523971"></image>
+                  </view>
+                    </view>
+                  </view>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+        
+        <view class="112">
+          <!-- 分割线 -->
+          <view class="divLine"></view>
+          <view  class="rectangle_box_position">
+            <view class="rectangle_box">
+              <view class="rectangle_logo">
+                <text>{{item.note}}</text>
+          <view wx:for="{{note}}" wx:key="key">{{item}}\n</view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="12">
+      <view bindtap="car_left">
+        <view hidden="{{hcar_left}}">
+          <view  class="rectangle_box_position">
+            <view class="rectangle_box">
+              <view class="rectangle_logo">
+                <text>{{item.car_left}}</text>
+                </view>
+              </view>
+            </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

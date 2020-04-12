@@ -1,0 +1,5 @@
+<view class="body">
+  <button class="aid_button" bindtap="goCarAccident">车祸急救</button>
+  <button class="aid_button" bindtap="goGasPoisoning">触电急救</button>
+  <button class="aid_button" bindtap="goDrowning">溺水急救</button>
+</view>

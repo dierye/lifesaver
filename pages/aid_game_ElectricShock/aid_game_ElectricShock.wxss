@@ -1,0 +1,130 @@
+.body{
+  margin: 15rpx 15rpx 15rpx 15rpx;
+  padding-bottom: 15rpx;
+  border:3px solid red; 
+}
+.body text{
+  display:block;
+  text-indent: 40rpx;
+}
+.dialogue1{
+  flex-direction:row;
+  display:flex;
+  margin-top: 25rpx;
+  /* justify-content: space-between; */
+}
+/* 手指 */
+.finger{
+  width: 50%;
+  height: 60%;
+}
+/*分割线样式*/
+.divLine{
+  margin-top: 15rpx;
+  margin-bottom: 15rpx;
+  background: rgb(219, 47, 47);
+  width: 100%;
+  height: 3rpx;
+}
+/* 对话气泡框的位置 */
+.box_position{
+  display: flex;
+  align-items: right;
+  justify-content: flex-end;
+  margin-top: 15rpx;
+  float: top;
+}
+/* 对话气泡框 */
+.arrow_box {
+  width: 400rpx;
+	position: relative;
+	background: #88b7d5;
+	border: 4rpx solid #c2e1f5;
+  border-radius: 7px;
+}
+/* 箭头 */
+.arrow_box:after, .arrow_box:before {
+	right: 100%;
+  top: 50%;
+	border: solid transparent;
+	content: " ";
+	height: 0;
+	width: 0;
+	position: absolute;
+	pointer-events: none;
+}
+/* 箭头颜色填充 */
+.arrow_box:after {
+	border-color: rgba(136, 183, 213, 0);
+	border-right-color: #88b7d5;
+	border-width: 30rpx;
+	margin-top: -30rpx;
+}
+/* 箭头边框 */
+.arrow_box:before {
+	border-color: rgba(194, 225, 245, 0);
+	border-right-color: #c2e1f5;
+	border-width: 36rpx;
+	margin-top: -36rpx;
+}
+/* 对话气泡框中的文字样式 */
+.logo {
+    margin-top: 10rpx;
+    margin-bottom: 10rpx;
+    color: #ddf8c6;
+    line-height: 50rpx;
+    font-size: 34rpx;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+/* 矩形位置 */
+.rectangle_box_position{
+  /* 上、右、下、左 */
+  margin: 15rpx 25rpx 15rpx 15rpx;
+}
+/* 矩形形状 */
+.rectangle_box{
+  width: 100%;
+  height: 70%;
+	position: relative;
+	background: #ecae28;
+	border: 4rpx solid #ecb53e;
+  border-radius: 7px;
+  text-indent: 2em;
+}
+/* 矩形的文字样式 */
+.rectangle_logo {
+    margin-top: 10rpx;
+    margin-bottom: 10rpx;
+    color: #ebd77e;
+    line-height: 40rpx;
+    font-size: 30rpx;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.reaction_talk_img{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.talk_img{
+  margin-right: 50rpx;
+}
+/* 图片 */
+.talk{
+  width: 220rpx;
+  height: 260rpx;
+}
+/* 文字图片 */
+.img_all{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15rpx;
+
+}
+.img_all image{
+  border-radius: 10rpx;
+  overflow: hidden;
+}
