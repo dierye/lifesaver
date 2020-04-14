@@ -9,18 +9,19 @@ Page({
    * 页面的初始数据
    */
   data: {
-
     grade: 0, //成绩
-    questionnum: 20, //总数
+    questionnum: 10, //总数
     index: 0, //下标
-    canAnswer: '', //是否可以答题
-    passscore: 60, //60 通过
+    canAnswer: '下一题', //下一题或者完成答题
+    passscore: 80, //80 通过
     rightAnswer: '___',
     answertimes: 0, //答题次数
 
     net: [],
     passtimes: 0, //通过次数
     topscore: 0,
+    isDisabled:false,  //为false时按钮可用，true时按钮禁用
+    isNextShow: 'none' //显示和隐藏下一题按钮
   },
   //选项点击操作
   Select: function(e) {
@@ -34,36 +35,35 @@ Page({
     //答案正确
     if (right_answer.indexOf(select) != -1) {
       this.setData({
-        grade: this.data.grade + 5, //得分+5
+        grade: this.data.grade + (100 / this.data.questionnum), //得分+10
       })
 
     }
     this.setData({
       rightAnswer: right_answer,
+      isDisabled:true,   //按钮禁用
+      isNextShow: 'inline-block'
     })
+  },
+  toNext() { //点击跳转下一题
     var self = this;
+    self.setData({
+      rightAnswer: '___',
+      isNextShow:'none',
+      isDisabled: false,  //按钮可用
+    })
+    if (this.data.index == this.data.questionnum - 2) {
+      this.setData({
+        canAnswer: '完成答题'      //下一题提示完成答题，计算分数
+      })
+    }
     //不是最后一道题，跳转下一题
     if (this.data.index < this.data.questionnum - 1) {
-      setTimeout(function() {
-        self.setData({
-          rightAnswer: '___',
-        })
-        self.NextQuestion(); //要延时执行的代码
-      }, 1000) //延迟时间 这里是1秒
-
+        self.NextQuestion(); 
     }
     //最后一道题
     else if (this.data.index == this.data.questionnum - 1) {
-      this.setData({
-        canAnswer: 'true' //禁止答题
-      })
-      setTimeout(function() {
-        self.setData({
-          rightAnswer: '___',
-        })
-        self.GoEnd(); //要延时执行的代码
-      }, 1000) //延迟时间 这里是1秒
-
+        self.GoEnd(); 
     }
   },
   //跳转下一道题
@@ -83,6 +83,10 @@ Page({
   },
   //跳转结束页面
   GoEnd: function() {
+    wx.showLoading({
+      title:'成绩计算中',
+      mask:true
+    })
     var url = '';
     app.globalData.grade = this.data.grade;
     if (this.data.grade > this.data.topscore) {
@@ -121,8 +125,10 @@ Page({
           }
         })
         console.log(err);
+      },
+      complete: () => {
+        wx.hideLoading()
       }
-
     })
     wx.redirectTo({
       url: url,
@@ -137,13 +143,24 @@ Page({
     this.setData({
       grade: 0,
     })
-    //查询数据  news对应的是集合的名称   
-    db.collection('QandA').get({
-      //如果查询成功的话    
-      success: res => {
-        //这一步很重要，给ne赋值，没有这一步的话，前台就不会显示值      
-        this.setData({
-          net: res.data
+    // //查询数据  news对应的是集合的名称   
+    // db.collection('QandA').get({
+    //   //如果查询成功的话    
+    //   success: res => {
+    //     //这一步很重要，给ne赋值，没有这一步的话，前台就不会显示值      
+    //     //console.log(res);
+    //     this.setData({
+    //       net: res.data
+    //     })
+    //   }
+    // })
+    wx.cloud.callFunction({
+      name:'getQuestions',
+      success:res=>{
+        //console.log(res)
+        _this.setData({
+          net:res.result.rst.data,
+          questionnum:res.result.rst.data.length
         })
       }
     })

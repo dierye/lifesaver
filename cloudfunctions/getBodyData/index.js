@@ -23,6 +23,7 @@ exports.main = async(event, context) => {
     dates.unshift(year + "." + month + "." + date);
   }
   return {
+    length: bodydatas.length,
     weights: weights,
     BMIs: BMIs,
     dates: dates

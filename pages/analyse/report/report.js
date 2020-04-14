@@ -145,20 +145,38 @@ Page({
       data: {},
       success: res => {
         console.log(res);
+        var tempdates;
+        var tempweights;
+        var tempBMIs;
+        //当数据库查询到数据时
+        if(res.result.length>0){
+          tempdates = res.result.dates;
+          tempBMIs = res.result.BMIs;
+          tempweights = res.result.weights ;
+        } else {//当数据库没有当前用户的数据数据时,显示提示框
+          tempdates = ["today"];
+          tempweights = [50];
+          tempBMIs = [28];
+          wx.showToast({
+            title: '暂时没有您的记录',
+            icon:'none',
+            duration:2000
+          })
+        }
         that.setData({
-          dataX: res.result.dates
+          dataX: tempdates 
         })
         //先绘制BMI的折线图
         that.setData({
-          dataY: res.result.BMIs,
+          dataY: tempBMIs,
           titlestr: "BMI指数变化",
           seriesname: "BMI"
         })
         Chart.setOption(this.getOption());
-        
+
         //绘制weight的折线图
         that.setData({
-          dataY: res.result.weights,
+          dataY: tempweights,
           titlestr: "体重变化（kg、公斤）",
           seriesname: "体重"
         })

@@ -4,7 +4,7 @@ cloud.init()
 const db = cloud.database()
 
 function addData(bodydata, openid) {
-  console.log('addData: ' + bodydata.BMI);
+  //console.log('addData: ' + bodydata.BMI);
   return db.collection('bodydata').add({
     data: {
       _openid: openid,

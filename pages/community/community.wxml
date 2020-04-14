@@ -1,15 +1,15 @@
 <!--pages/community/community.wxml-->
 <view class='btns'>
-<button class='attention'>
-<image src='../img/community/attention.png'> </image><text>急救知识辟谣</text>
+<button class='attention' bindtap="toKnowledge">
+<image src='../icons/community/attention.png'> </image><text>急救知识辟谣</text>
 </button>
-<button class='news'>
-<image src='../img/community/news.png'></image><text>急救新闻播报</text> 
+<button class='news' bindtap="toNews" >
+<image src='../icons/community/news.png'></image><text>急救新闻播报</text> 
 </button>
 <button class='answer' bindtap="answerBtn">
-<image src='../img/community/answer.png'></image><text>急救知识答题</text>
+<image src='../icons/community/answer.png'></image><text>急救知识答题</text>
 </button>
 <button class='game'>
-<image src='../img/community/game.png'></image><text>急救模拟游戏</text>
+<image src='../icons/community/game.png'></image><text>急救模拟游戏</text>
 </button>
 </view>

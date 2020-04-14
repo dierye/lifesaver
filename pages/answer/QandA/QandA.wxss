@@ -1,44 +1,71 @@
 /* pages/answer/QandA/QandA.wxss */
-page{
-  background-color:#f9f8f7; 
+
+page {
+  background-color: #f9f8f7;
 }
-.headText{
+
+.headText {
   width: 90%;
   margin: auto;
   margin-top: 50rpx;
 }
-.grade{
+
+.grade {
   float: left;
 }
-.qnum{
+
+.qnum {
   float: right;
 }
-.line{
+
+.line {
   clear: both;
   padding-top: 20rpx;
   border-bottom: #ccc 2px solid;
 }
-.question{
+
+.question {
   padding-top: 120rpx;
   width: 80%;
-  margin:auto;
+  margin: auto;
   margin-bottom: 50rpx;
+  font-size: 35rpx;
 }
-.answers{
+
+.answers {
   margin-top: 30rpx;
 }
-.answers button{
+
+.answers button {
   margin-bottom: 40rpx;
   width: 80%;
   text-align: left;
 }
-.right{
+
+.OK {
   width: 80%;
   margin: auto;
-  margin-top: 150rpx;
+  margin-top: 100rpx;
 }
-.right text{
-  color: #99CC33;
+.OK image{
+  vertical-align: middle;
+}
+.right text {
+  color: #9c3;
   font-weight: bold;
-  font-size:60rpx; 
+  font-size: 60rpx;
+}
+
+.right {
+  width: 49%;
+  text-align: left;
+  display: inline-block;
+}
+
+.next {
+  width: 49%;
+  text-align: right;
+  display: inline-block;
+  color:#1296db;
+  text-decoration: underline;
 }

@@ -12,6 +12,16 @@ Page({
       url: '../answer/index/index',
     })
   },
+  toKnowledge(){
+    wx.navigateTo({
+      url: '../aid_knowledge/aid_knowledge',
+    })
+  },
+  toNews(){
+    wx.navigateTo({
+      url: '../aid_news/aid_news',
+    })
+  },
   /**
    * 生命周期函数--监听页面加载
    */

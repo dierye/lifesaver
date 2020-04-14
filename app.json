@@ -26,7 +26,6 @@
     "pages/userInfo/answerrecord/answerrecord",
     "pages/aid_news/aid_news",
     "pages/aid_knowledge/aid_knowledge",
-    "pages/aid_game/aid_game",
     "pages/aid_news_detail/aid_news_detail",
     "pages/userInfo/mycollection/mycollection"
   ],
@@ -37,36 +36,36 @@
   },
   "window": {
     "backgroundTextStyle": "light",
-    "navigationBarBackgroundColor": "#fff",
+    "navigationBarBackgroundColor": "#FF9999",
     "navigationBarTitleText": "LifeSaver急救",
-    "navigationBarTextStyle": "black"
+    "navigationBarTextStyle": "white"
   },
   "tabBar": {
     "selectedColor": "#f23030",
     "list": [
       {
         "pagePath": "pages/home/home",
-        "iconPath": "pages/img/footer/home.png",
+        "iconPath": "pages/icons/footer/home.png",
         "text": "主页",
-        "selectedIconPath": "pages/img/footer/homes.png"
+        "selectedIconPath": "pages/icons/footer/homes.png"
       },
       {
         "pagePath": "pages/bindup/bindup",
-        "iconPath": "pages/img/footer/bindup.png",
+        "iconPath": "pages/icons/footer/bindup.png",
         "text": "快速包扎",
-        "selectedIconPath": "pages/img/footer/bindups.png"
+        "selectedIconPath": "pages/icons/footer/bindups.png"
       },
       {
         "pagePath": "pages/community/community",
-        "iconPath": "pages/img/footer/class.png",
+        "iconPath": "pages/icons/footer/class.png",
         "text": "社区",
-        "selectedIconPath": "pages/img/footer/classs.png"
+        "selectedIconPath": "pages/icons/footer/classs.png"
       },
       {
         "pagePath": "pages/index/index",
-        "iconPath": "pages/img/footer/my.png",
+        "iconPath": "pages/icons/footer/my.png",
         "text": "我的",
-        "selectedIconPath": "pages/img/footer/mys.png"
+        "selectedIconPath": "pages/icons/footer/mys.png"
       }
     ]
   },
