@@ -24,10 +24,17 @@
     "pages/analyse/report/report",
     "pages/userInfo/personaldata/personaldata",
     "pages/userInfo/answerrecord/answerrecord",
+    "pages/userInfo/mycollection/mycollection",
     "pages/aid_news/aid_news",
-    "pages/aid_knowledge/aid_knowledge",
     "pages/aid_news_detail/aid_news_detail",
-    "pages/userInfo/mycollection/mycollection"
+    "pages/aid_knowledge/aid_knowledge",
+    "pages/aid_knowledge_detail/aid_knowledge_detail",
+    "pages/aid_game/aid_game",
+    "pages/aid_game_ElectricShock/aid_game_ElectricShock",
+    "pages/aid_game_CarAccident/aid_game_CarAccident",
+    "pages/aid_cehsi/aid_cehsi",
+    "pages/aid_cehsi_detail/aid_cehsi_detail",
+    "pages/aid_game_Drowning/aid_game_Drowning"
   ],
   "permission": {
     "scope.userLocation": {

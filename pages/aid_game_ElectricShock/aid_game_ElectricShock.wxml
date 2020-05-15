@@ -18,8 +18,14 @@
           <view class="arrow_box">
             <view class="logo">
               <text style="font-size:40rpx;">如果你周围有触电的人，你首先会怎么做？</text>
-              <text bindtap="electric_turnoff" style="color:#EE4000;">1.首先关掉电源</text>
-              <text bindtap="electric_save" style="color:#EE4000;">2.直接去救人</text>
+              <button class='btnfinger' bindtap="electric_turnoff">
+                <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                <view>1.先关掉电源</view>
+              </button>
+              <button class='btnfinger' bindtap="electric_save">
+                <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                <view>2.直接去救人</view>
+              </button>
             </view>
           </view>
         </view>
@@ -44,8 +50,14 @@
               <view class="arrow_box">
                 <view class="logo">
                   <text style="font-size:40rpx;">倘若触电的人倒在漏电的机器上，你会怎么做？</text>
-                  <text bindtap="electric_tool" style="color:#EE4000;">1.找工具将触电者拉开</text>
-                  <text bindtap="electric_hand" style="color:#EE4000;">2.用手去拉触电者</text>
+                  <button class='btnfinger' bindtap="electric_tool">
+                    <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                    <view>1.用绝缘工具</view>
+                  </button>
+                  <button class='btnfinger' bindtap="electric_hand">
+                    <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                    <view>2.直接用手</view>
+                  </button>
                 </view>
               </view>
             </view>
@@ -70,8 +82,14 @@
                 <view class="arrow_box">
                   <view class="logo">
                     <text style="font-size:40rpx;">当触电者脱离电源后，，你应该怎么做？</text>
-                    <text bindtap="electric_noonlookers" style="color:#EE4000;">1.不让其他人围观</text>
-                    <text bindtap="electric_onlookers" style="color:#EE4000;">2.立刻围观上去查看伤情</text>
+                    <button class='btnfinger' bindtap="electric_noonlookers">
+                      <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                      <view>1.禁止围观</view>
+                    </button>
+                    <button class='btnfinger' bindtap="electric_onlookers">
+                      <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                      <view>2.允许围观</view>
+                    </button>
                   </view>
                 </view>
               </view>
@@ -97,9 +115,18 @@
                       <view class="arrow_box">
                         <view class="logo">
                           <text style="font-size:40rpx;">触电者的情况是否严重？</text>
-                          <text bindtap="electric_noserious" style="color:#EE4000;">并不是很不严重</text>
-                          <text bindtap="electric_serious" style="color:#EE4000;">较为严重</text>
-                          <text bindtap="electric_nobreathe" style="color:#EE4000;">没有呼吸</text>
+                          <button class='btnfinger' bindtap="electric_noserious">
+                            <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                            <view>1.不是很严重</view>
+                          </button>
+                          <button class='btnfinger' bindtap="electric_serious">
+                            <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                            <view>2.较为严重</view>
+                          </button>
+                          <button class='btnfinger' bindtap="electric_nobreathe">
+                            <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                            <view>3.特别严重</view>
+                          </button>
                         </view>
                       </view>
                     </view>

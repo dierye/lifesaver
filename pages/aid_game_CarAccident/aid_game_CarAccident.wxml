@@ -5,6 +5,7 @@
       <text class="rectangle_logo">{{item.car_nav}}</text>
     </view>
   </view>
+
   <!-- 分割线 -->
   <view class="divLine"></view>
   <view class="1">
@@ -16,8 +17,14 @@
           <view class="arrow_box">
             <view class="logo">
               <text style="font-size:40rpx;">{{item.car_title1}}</text>
-              <text bindtap="car_help" style="color:#EE4000;">1.提供力所能及的帮助</text>
-              <text bindtap="car_left" style="color:#EE4000;">2.事不关己，默默离开</text>
+              <button class='btnfinger' bindtap="car_help">
+                <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                <view>1.上前帮助</view>
+              </button>
+              <button class='btnfinger' bindtap="car_left">
+                <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                <view>2.默默离开</view>
+              </button>
             </view>
           </view>
         </view>
@@ -29,10 +36,10 @@
         <view class="1111">
         <view class="rectangle_box_position">
           <view class="rectangle_box">
-            <view class="rectangle_logo">
-            <text style="text-align:center;font-size: 40rpx;">{{item.car_title2}}</text>
-            <text>{{item.car_title2_1}}</text>
-            <text>{{item.car_title2_2}}\n</text>
+            <view>
+            <text class="rectangle_logo" style="font-size: 40rpx;">{{item.car_title2}}\n</text>
+            <text class="rectangle_logo">{{item.car_title2_1}}\n</text>
+            <text class="rectangle_logo">{{item.car_title2_2}}\n</text>
             <view class="car_img">
               <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E9%A6%96%E5%85%88%E5%88%A4%E6%96%AD%E4%BC%A4%E5%91%98%E6%98%AF%E5%90%A6%E8%BF%98%E6%9C%89%E6%84%8F%E8%AF%86.jpg?sign=3186fb060e76dd014b0c6232e0362ab2&t=1586523798"></image>
             </view>
@@ -46,8 +53,14 @@
             <view class="arrow_box_position">
               <view class="arrow_box">
                 <view class="logo">
-                  <text bindtap="car_no" style="color:#EE4000;font-size:40rpx;line-height:80rpx;">1.没有呼吸和脉搏</text>
-                  <text bindtap="car_yes" style="color:#EE4000;font-size:40rpx;line-height:80rpx;">2.有呼吸和脉搏</text>
+                  <button class='btnfinger' bindtap="car_no">
+                    <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                    <view>1.没呼吸脉搏</view>
+                  </button>
+                  <button class='btnfinger' bindtap="car_yes">
+                    <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                    <view>2.有呼吸脉搏</view>
+                  </button>
                 </view>
               </view>
             </view>
@@ -81,10 +94,22 @@
                   <view class="arrow_box">
                     <view class="logo">
                       <text style="font-size: 40rpx;">{{item.car_title4}}</text>
-                      <text bindtap="ordinary" style="color:#EE4000;font-size:38rpx;">{{item.car_title41}}</text>
-                      <text bindtap="fracture" style="color:#EE4000;font-size:38rpx;">{{item.car_title42}}</text>
-                      <text bindtap="coma" style="color:#EE4000;font-size:38rpx;">{{item.car_title43}}</text>
-                      <text bindtap="bleeding" style="color:#EE4000;font-size:38rpx;">{{item.car_title44}}</text>
+                      <button class='btnfinger' bindtap="ordinary">
+                        <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                        <view>{{item.car_title41}}</view>
+                      </button>
+                      <button class='btnfinger' bindtap="fracture">
+                        <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                        <view>{{item.car_title42}}</view>
+                      </button>
+                      <button class='btnfinger' bindtap="coma">
+                        <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                        <view>{{item.car_title43}}</view>
+                      </button>
+                      <button class='btnfinger' bindtap="bleeding">
+                        <image class='btnImg' src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/%E6%89%8B%E6%8C%87.png?sign=3e7548d062998166280f73a9bea0ab4e&t=1589110800'></image>
+                        <view>{{item.car_title44}}</view>
+                      </button>
                     </view>
                   </view>
                 </view>
@@ -97,8 +122,9 @@
                   <view class="rectangle_box">
                     <view class="rectangle_logo">
                       <view>{{item.car_title41_1}}\n</view>
-                      <view class="car_img"></view>
+                      <view class="car_img">
                           <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_game/aid_game_CarAccident/%E5%BC%80%E6%94%BE%E6%B0%94%E9%81%93.jpg?sign=cd6a329471e0336f36bb449728ca01a0&t=1586523863"></image>
+                      </view>
                     </view>
                   </view>
                 </view>

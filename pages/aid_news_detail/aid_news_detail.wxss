@@ -12,7 +12,7 @@
 .nav{
   margin:30rpx 0rpx; 
   display: flex;
-  font-size: 28rpx;
+  font-size: 32rpx;
   font-weight: 600;
 }
 .nav_date{
@@ -43,8 +43,8 @@
   vertical-align: middle;
 }
 .zonghe image{
-  width: 50rpx;
-  height: 50rpx;
+  width: 65rpx;
+  height: 65rpx;
 }
 .likeNum{
   width: 30%;
@@ -61,18 +61,21 @@
   text-align: center;
   height: 100%;
 }
+/* 评论 */
 .tip{
-  font-size: 50rpx;
   margin-top: 30rpx;
+  font-size: 48rpx;
   color: goldenrod;
 }
-.pinglunItem{
-  border-bottom: 2px solid gainsboro;
-  margin-left: 50rpx;
-  margin-top: 30rpx;
+.commentItem{
+  border-bottom: 4rpx solid gainsboro;
+  margin: 30rpx 50rpx 0rpx 50rpx;
 }
 .input{
-  border: 2px solid gainsboro;
-  margin-top: 130rpx;
-  margin-bottom: 60rpx;
+  height: 80rpx;
+  border: 8rpx solid gainsboro;
+  margin: 80rpx 60rpx 60rpx 60rpx;
+}
+.input_button{
+  margin: 10rpx 80rpx 100rpx 80rpx;
 }

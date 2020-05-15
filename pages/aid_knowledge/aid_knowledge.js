@@ -1,5 +1,4 @@
 const DB = wx.cloud.database().collection("aid_knowledge")
-
 const DB_smooth = wx.cloud.database().collection("aid_smooth")
 // 轮播图设置
 const app = getApp()
@@ -8,8 +7,6 @@ Page({
   data: {
     aid_knowledge: [],
     smoothData: [],
-
-
     imgUrls: [
       'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E8%BE%9F%E8%B0%A3/aid_knowledge_piyao1.jpg?sign=bc02d62029631bc2a3dbb2cb1856523e&t=1585612241',
       'https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E8%BE%9F%E8%B0%A3/aid_knowledge_piyao2.jpg?sign=36dd857de677e9d98e0e6f8607bcde1a&t=1585612288',
@@ -41,21 +38,16 @@ Page({
     current: 0,
   },
 
-
-  toKnowledgeDetail(e) {
-    // 对于id进行抓取
-    let knowledge_detail_id = e.currentTarget.dataset.id;
-    var that = this;
-    console.log(e)
+// 跳转到详情页
+  toKnowledgeDetail(event) {
+    console.log("点击获取的数据", event.currentTarget.dataset.item._id)
     wx.navigateTo({
-      // 通过url将id的值传过去
-      url: '../../pages/aid_knowledge_detail/aid_knowledge_detail?id=' + knowledge_detail_id,
+      url: '../../pages/aid_knowledge_detail/aid_knowledge_detail?id=' + event.currentTarget.dataset.item._id,
     })
   },
 
   onLoad: function (options) {
     console.log(options);
-
     var that = this;
     //滚动播报连接数据库aid_swiper
     DB_smooth.get({

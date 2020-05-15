@@ -32,8 +32,8 @@
 
 <!-- 新闻内容列表 -->
 <view class="aid_newsC">
-<view wx:for="{{news}}" wx:key="key" bindtap="toNewsDetail" data-id="{{item.id}}" class="aid_newslink">
-<!-- <navigator url="../aid_news_detail/aid_news_detail?id={{item.id}}" class="aid_newslink" wx:for="{{news}}" wx:key="{{index}}"> -->
+  <view wx:for="{{news}}" wx:key="key" bindtap="toNewsDetail" data-item="{{item}}" class="aid_newslink">
+<!-- <view wx:for="{{news}}" wx:key="key" bindtap="toNewsDetail" data-id="{{item.id}}" class="aid_newslink"> -->
      <!-- 分割线 -->
     <view class="divLine"></view>
     <view class="aid_newsC2">

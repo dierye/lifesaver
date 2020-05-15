@@ -11,12 +11,6 @@
   flex-direction:row;
   display:flex;
   margin-top: 25rpx;
-  /* justify-content: space-between; */
-}
-/* 手指 */
-.finger{
-  width: 50%;
-  height: 60%;
 }
 /*分割线样式*/
 .divLine{
@@ -36,8 +30,8 @@
 }
 /* 对话气泡框 */
 .arrow_box {
-  width: 350rpx;
-  height: 70%;
+  width: 430rpx;
+  height: 340rpx;
 	position: relative;
 	background: #88b7d5;
 	border: 4rpx solid #c2e1f5;
@@ -70,11 +64,11 @@
 }
 /* 对话气泡框中的文字样式 */
 .logo {
-    margin-top: 10rpx;
-    margin-bottom: 10rpx;
+    margin-top: 15rpx;
+    margin-bottom: 15rpx;
     color: #ddf8c6;
     line-height: 40rpx;
-    font-size: 34rpx;
+    font-size: 40rpx;
     font-weight: bold;
     text-transform: uppercase;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -96,9 +90,9 @@
 .rectangle_logo {
     margin-top: 10rpx;
     margin-bottom: 10rpx;
-    color: #ebd77e;
-    line-height: 40rpx;
-    font-size: 30rpx;
+    color: #e9e9dc;
+    line-height: 55rpx;
+    font-size: 38rpx;
     font-weight: bold;
     text-transform: uppercase;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -112,4 +106,26 @@
 .talk{
   width: 250rpx;
   height: 300rpx;
+}
+/* 按钮 */
+.btnfinger {
+  width: 400rpx;
+  margin-top: 20rpx;
+  background-color: rgb(228, 52, 52);
+  color: white;
+  border-radius: 98rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size:38rpx;
+}
+.btnImg {
+  margin-right: 8rpx;
+  width: 60rpx;
+  height: 60rpx;
+}
+.btnfinger::after {
+  border-radius: 98rpx;
+  border: 0; 
 }

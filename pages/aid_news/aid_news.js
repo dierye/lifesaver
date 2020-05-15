@@ -52,16 +52,20 @@ Page({
   bindchange: function (e) {
     this.setData({ current: e.detail.current })
   },
-  
-  toNewsDetail(e) {
-    // 对于id进行抓取
-    let news_detail_id = e.currentTarget.dataset.id;
-    var that = this;
-    console.log(e)
+  // 跳转至详情页
+  toNewsDetail(event) {
+    console.log("点击获取的数据", event.currentTarget.dataset.item._id)
     wx.navigateTo({
-      // 通过url将id的值传过去
-      url: '../../pages/aid_news_detail/aid_news_detail?news_detail_id=' + news_detail_id,
+      url: '../../pages/aid_news_detail/aid_news_detail?id=' + event.currentTarget.dataset.item._id,
     })
+    // // 对于id进行抓取
+    // let news_detail_id = e.currentTarget.dataset.id;
+    // var that = this;
+    // console.log(e)
+    // wx.navigateTo({
+    //   // 通过url将id的值传过去
+    //   url: '../../pages/aid_news_detail/aid_news_detail?news_detail_id=' + news_detail_id,
+    // })
   },
 
   onLoad: function (options) {

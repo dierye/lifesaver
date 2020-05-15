@@ -99,13 +99,11 @@
   padding-top: 16rpx;
   padding-left: 15rpx;
   /* text-indent: 2em; */
-  font-size: 32rpx;
+  font-size: 36rpx;
 }
 /* 底部文字 */
 .aid_newsC2_bottom{
   padding-top: 15rpx;
-  font-size: 22rpx;
+  font-size: 32rpx;
   color: #a19f9f;
-  /* padding-bottom: 10rpx; */
-  
 }

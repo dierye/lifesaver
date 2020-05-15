@@ -51,8 +51,8 @@
   vertical-align: middle;
 }
 .zonghe image{
-  width: 50rpx;
-  height: 50rpx;
+  width: 65rpx;
+  height: 65rpx;
 }
 .favoriteNum{
   width: 30%;
@@ -69,18 +69,21 @@
   text-align: center;
   height: 100%;
 }
+/* 评论 */
 .tip{
   margin-top: 30rpx;
-  font-size: 50rpx;
+  font-size: 48rpx;
   color: goldenrod;
 }
-.comment_input{
-  border: 2px solid gainsboro;
-  margin-top: 150rpx;
-  margin-bottom: 60rpx;
-}
 .commentItem{
-  border-bottom: 2px solid gainsboro;
-  margin-left: 50rpx;
-  margin-top: 30rpx;
+  border-bottom: 4rpx solid gainsboro;
+  margin: 30rpx 50rpx 0rpx 50rpx;
+}
+.input{
+  height: 80rpx;
+  border: 8rpx solid gainsboro;
+  margin: 80rpx 60rpx 60rpx 60rpx;
+}
+.input_button{
+  margin: 10rpx 80rpx 100rpx 80rpx;
 }

@@ -107,7 +107,7 @@
 .rumor_desc{
   margin-top: 18rpx;
   text-indent: 2em;
-  font-size: 33rpx;
+  font-size: 34rpx;
   font-weight: 540;
   font-family: '宋体';
   line-height: 50rpx;
@@ -130,8 +130,8 @@
   vertical-align: middle;
 }
 .zonghe image{
-  width: 50rpx;
-  height: 50rpx;
+  width: 65rpx;
+  height: 65rpx;
 }
 .favoriteNum{
   width: 30%;
