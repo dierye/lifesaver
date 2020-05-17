@@ -1,8 +1,8 @@
 
 <view class="concet">
 {{arr[0].mname}}
-<text>视频学习</text>
-<video class="vid" src="{{url}}"></video>
+<!-- <text>视频学习</text>
+<video class="vid" src="{{url}}"></video> -->
 <text>图片学习</text>
 <image class="pic" src="{{arr[0].pic}}"></image>
 <text>操作方法 </text>

@@ -1,5 +1,5 @@
 <!--pages/medical/medical.wxml-->
-<video class="header" src="{{url}}"> </video>
+<!-- <video class="header" src="{{url}}"> </video> -->
 <view class="concet">
 <view class="concet_detail">
 {{titles[0]}}

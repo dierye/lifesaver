@@ -11,7 +11,7 @@ Page({
 
     wx.makePhoneCall({
 
-      phoneNumber: '18324611668',
+      phoneNumber: '18312344556',  //个人电话号码
 
     })
 

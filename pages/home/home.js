@@ -1,8 +1,10 @@
 // pages/community/community.js
 //input.js
+var status = true;
 Page({
   data: {
     focus: false,
+    status: status
   },
   longPress: function () {
 
@@ -11,6 +13,14 @@ Page({
       phoneNumber: '18324611668',
 
     })
+  },
+  warnShow: function (event) {
+    status = false
+    this.setData({ status: status })　　　　//setData方法可以建立新的data属性，从而起到跟视图实时同步的效果
+  },
+  toastHide: function (event) {
+    status = true
+    this.setData({ status: status })
   },
   /*touchStart: function (e) {
 

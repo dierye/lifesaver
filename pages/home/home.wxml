@@ -9,8 +9,11 @@
       <!-- 12ob  -->
     </view>  
 <view class="phone">
-<view bindlongpress="aidBtn" class="aid"><text>120</text></view>
-<view bindlongpress="policeBtn" class="police"><text>110</text></view>
+<view bindlongpress="aidBtn" class="aid" bindtap="warnShow"><text>120</text></view>
+<view bindlongpress="policeBtn" class="police" bindtap="warnShow"><text>110</text></view>
+<toast hidden="{{status}}" duration="2000" bindchange="toastHide">
+        长按进行呼叫
+</toast>
 </view>
 <view class="concet">
 <button bindtap="bindtapBtn" class="hurt"  data-text="H" >内外伤</button>
