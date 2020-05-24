@@ -2,4 +2,6 @@
 
 <button  data-text="头部包扎" bindtap="headBtn" class="head" ></button>
 <button data-text="肩部包扎"  bindtap="shoulderBtn" class="shoulder" ></button>
+<button data-text="上肢包扎"  bindtap="upArmBtn" class="arm" ></button>
+<button data-text="足（手）包扎"  bindtap="footBtn" class="foot" ></button>
 </view>
