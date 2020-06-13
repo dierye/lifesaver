@@ -1,3 +1,4 @@
+<wxs src="../../utils/tools.wxs" module="tools" />
 <view class="header">
 {{newname}}
 <view class="header_detail">
@@ -16,6 +17,7 @@
 {{titles[1]}}
 <view wx:for="{{meth}}" class="list" >
 <view class="list_detail">{{item}}</view>
+<image wx:if="{{tools.indexOf(item,'如图所示')}}" style="width: 150px; height: 100px; margin:10px;" mode="scaleToFill" src="{{arr[0].img}}"></image>
 </view>
 </view>
 </view>

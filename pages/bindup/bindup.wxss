@@ -32,3 +32,15 @@ button{
   top: 195rpx;
 }
 
+.arm{
+   position:  absolute;
+  left:195rpx;
+  top: 355rpx;
+}
+
+.foot{
+  position:  absolute;
+  left:255rpx;
+  bottom: 195rpx;
+}
+

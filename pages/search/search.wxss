@@ -44,10 +44,10 @@
 }
 .list:nth-child(even){
   background-color: #d0d0d0;
-  padding: 3px;
+  padding: 10px;
 }
 .list:nth-child(odd){
-  padding: 3px;
+  padding: 10px;
 }
 .search_result{
   position: absolute;
