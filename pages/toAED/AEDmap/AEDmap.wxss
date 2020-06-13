@@ -72,3 +72,11 @@
 .operations image{
   vertical-align: middle;
 }
+.searching_image{
+  width: 350rpx;
+  height: 350rpx;
+}
+.image-flex{
+  display:flex;
+  justify-content: center;
+}

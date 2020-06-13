@@ -6,6 +6,11 @@
     <view class='inputview '>
       <text class='title'>输入地址:</text>
       <view class='info '>
+        <picker name="location" class="real areatxt" mode="region" bindchange="bindRegionChange" value="{{region}}" custom-item="{{customItem}}">
+        <view>
+          {{region[0]}}-{{region[1]}}-{{region[2]}}
+        </view>
+      </picker>
         <input  placeholder='手动输入地址或者自动定位' required  cursor-spacing='20' name='position'></input>
       </view>
       <view class="autoposition">
@@ -23,7 +28,7 @@
           <image src="{{item}}" class="myimgs" mode="widthFix"></image>
         </view>
         <view class='loadimg ' bindtap="chuantupian">
-          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/%E6%B7%BB%E5%8A%A0.png?sign=dce08275edf6f5401f0b994cbe70cc8a&t=1584014324" class="moreimg" mode="widthFix"  ></image>
+          <image src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/icons/add.png" class="moreimg" mode="widthFix"  ></image>
         </view>
       </view>
     </view>

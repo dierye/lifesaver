@@ -11,7 +11,9 @@ Page({
     longitude: 113.324520,
     latitude: 23.099994,
     showflag: 'none',
-    checkflag: false
+    checkflag: false,
+    citysIndex: [0, 0, 0], //给一个初始值索引，因为有三列，所以3个0
+    region: ['省', '市', '区'],
   },
   //上传图片
   chuantupian() {
@@ -22,6 +24,12 @@ Page({
           imgpaths: chooseResult.tempFilePaths
         })
       },
+    })
+  },
+  bindRegionChange: function (e) {
+    //console.log('picker发送选择改变，携带值为', e.detail.value)
+    this.setData({
+      region: e.detail.value
     })
   },
   //定位到当前位置
@@ -78,9 +86,12 @@ Page({
   uploadInfo(){
     //照片保存完毕，上传其它信息
     var that = this;
+    var location = that.data.region[0] + "-" + that.data.region[1] + "-" + that.data.region[2];
+    console.log(location);
     //得到的信息导入到数据库中
     db.collection('AEDlocation').add({
       data: {
+        location:location,
         address: that.data.formInfo.detail.value.position,
         phone: that.data.formInfo.detail.value.phone,
         detail: that.data.formInfo.detail.value.detail_location,

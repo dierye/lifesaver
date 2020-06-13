@@ -1,1 +1,34 @@
 /* pages/aboutus/aboutus.wxss */
+.wrap{
+  margin-top: 150rpx;
+  padding-left: 40rpx;
+  padding-right: 40rpx;
+}
+.title{
+  display: inline-block;
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-right: 20rpx;
+}
+.logo{
+  display: flex;
+  align-items: center;
+}
+.logoimg{
+  margin-left: 20rpx;
+  width: 100rpx;
+  height: 100rpx;
+}
+.content{
+  display: inline-block;
+}
+.part{
+  margin-top: 20rpx;
+  margin-bottom: 20rpx;
+}
+text{
+  color: #0066cc;
+}
+.attention{
+  margin-top: 10rpx;
+}

@@ -3,7 +3,7 @@
 <button class='attention' bindtap="aidKnowledge">
 <image src='../icons/community/attention.png'> </image><text>急救知识辟谣</text>
 </button>
-<button class='news' bindtap="aidNews">>
+<button class='news' bindtap="aidNews">
 <image src='../icons/community/news.png'></image><text>急救新闻播报</text> 
 </button>
 <button class='answer' bindtap="answerBtn">

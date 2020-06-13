@@ -45,7 +45,7 @@ radio .wx-radio-input.wx-radio-input-checked::before{
 }
 
 .moreimg{
-  width: 150rpx;
+  width: 80rpx;
 }
 .loadimg::before{
   content: '';
@@ -60,13 +60,15 @@ radio .wx-radio-input.wx-radio-input-checked::before{
 .loadimg{
   width: 150rpx;
   height: 150rpx;
-  display: inline-block;
   border: solid 4rpx #aaa;
   margin: 0 20rpx;
   background-image:url('https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/AED.png?sign=f71536c5b4bfcc3fad8a597c2bc7d342&t=1583993343');
   background-repeat:no-repeat; 
   background-size:100% 100%; 
-  position: relative
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .imgviews{
   width: 250rpx;

@@ -7,7 +7,17 @@
       <cover-image class='refresh icon' bindtap="refreshMap" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/refresh-dark.png?sign=d3bb2cbd3ae98e61d75dbb3930c2f8a7&t=1583676439" style="width:70rpx; height:70rpx"></cover-image>
     </cover-view>
   </map>
-  
+  <zy-modal title='正在搜索附近AED...' hidden="{{modalHidden}}" bindconfirm="modalConfirm" bindcancel="modalCandel" confirmText="确认">
+    <view class="image-flex">
+      <image class="searching_image" src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/icons/searching.gif" mode='aspectFill'></image>
+    </view>
+    <!--
+    <view>搜索失败，暂没有当前城市的AED信息！！</view>
+    <view>江南三月雨微茫，罗伞叠烟湿幽香。</view>
+    <view>夏日微醺正可人，却傍佳木趁荫凉。</view>
+    <view>霜风清和更初霁，轻蹙蛾眉锁朱窗。</view>
+    <view>怜卿一片相思意，犹恐流年拆鸳鸯。</view>-->
+  </zy-modal>
   <view class="container2">
     <view class="operations">
       <view class="operate" bindtap="toSearch">
