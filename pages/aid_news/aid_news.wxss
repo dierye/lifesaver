@@ -19,7 +19,7 @@
   font-size: 40rpx;
   justify-content: center;
   align-items: center;
-  background-color: red;
+  background-color: rgb(238, 56, 56);
   color: #fff;
   border-radius: 10rpx;
   padding:10rpx;

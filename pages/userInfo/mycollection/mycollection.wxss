@@ -1,1 +1,103 @@
-/* pages/userInfo/mycollection/mycollection.wxss */
+/* 辟谣知识 */
+.aid_knowledge{
+  margin: 20rpx 10rpx 25rpx 10rpx; 
+}
+/*分割线样式*/
+.divLine{
+  background: rgb(199, 201, 196);
+  width: 100%;
+  height: 3rpx;
+}
+
+.title{
+  text-align: center;
+  font-size: 43rpx;
+  font-weight: 550;
+}
+.rumor_desc{
+  margin-top: 18rpx;
+  text-indent: 2em;
+  font-size: 34rpx;
+  font-weight: 540;
+  font-family: '宋体';
+  line-height: 50rpx;
+  /* 省略号 */
+  text-overflow:ellipsis;
+  z-index: -1;
+  display: -webkit-box;
+  word-break: break-all;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+
+}
+/* .zonghe{
+  flex-flow: row;
+  display: flex;
+  margin-top: 25rpx;
+  margin-bottom: 10rpx;
+  text-align: center;
+  vertical-align: middle;
+}
+.zonghe image{
+  width: 65rpx;
+  height: 65rpx;
+}
+.favoriteNum{
+  width: 30%;
+  text-align: center;
+  height: 100%;
+}
+.comment{
+  width: 40%;
+  text-align: center;
+  height: 100%;
+}
+.share{
+  width: 30%;
+  text-align: center;
+  height: 100%;
+} */
+/* 急救新闻 */
+
+/* 新闻主体 */
+.aid_newsC{
+  /*上、右、下、左*/
+  margin: 20rpx 10rpx 25rpx 10rpx; 
+}
+/*分割线样式*/
+.divLine{
+  background: rgb(199, 201, 196);
+  width: 100%;
+  height: 3rpx;
+}
+.aid_newsC2{
+  height: 190rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  /* align-items: center; */
+  justify-content: center; 
+
+}
+/* 图片样式 */
+.aid_newsC2_IMG{
+  padding-top: 15rpx;
+}
+.aid_newsC2_image{
+  width: 200rpx;
+  height: 160rpx;
+}
+/* 文字样式 */
+.aid_newsC2_TEXT{
+  padding-top: 16rpx;
+  padding-left: 15rpx;
+  /* text-indent: 2em; */
+  font-size: 36rpx;
+}
+/* 底部文字 */
+.aid_newsC2_bottom{
+  padding-top: 15rpx;
+  font-size: 32rpx;
+  color: #a19f9f;
+}

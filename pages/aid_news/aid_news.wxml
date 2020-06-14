@@ -54,11 +54,3 @@
 </view>
 
 </view>
-
-<!-- <view class='a' wx:for="{{news}}"> -->
-    <!--index为每个数据对应的下标-->
-    <!-- <view >序号：{{index+1}}</view> -->
-    <!--item就相当于数组名+下标的结合体，适用于调用数组所有数据-->
-    <!-- <view>{{item.desc}}</view>
-    
-</view> -->

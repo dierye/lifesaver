@@ -93,12 +93,7 @@
   width: 100%;
   height: 3rpx;
 }
-.aid_knowledge1{
-  
-}
-.aid_knowledge_content{
-  /* height: 300rpx; */
-}
+
 .title{
   text-align: center;
   font-size: 43rpx;
