@@ -5,7 +5,11 @@ Page({
    * 页面的初始数据
    */
   data: {
-
+    teamname:"小青急救小分队",
+    logourl:"cloud://main-wc2xz.6d61-main-wc2xz-1259126940/icons/logo2.png",
+    version:"1.0.0.1",
+    updatetime:"2020.06.13",
+    email:"1963479411@qq.com"
   },
 
   /**

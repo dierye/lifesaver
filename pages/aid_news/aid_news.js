@@ -58,14 +58,6 @@ Page({
     wx.navigateTo({
       url: '../../pages/aid_news_detail/aid_news_detail?id=' + event.currentTarget.dataset.item._id,
     })
-    // // 对于id进行抓取
-    // let news_detail_id = e.currentTarget.dataset.id;
-    // var that = this;
-    // console.log(e)
-    // wx.navigateTo({
-    //   // 通过url将id的值传过去
-    //   url: '../../pages/aid_news_detail/aid_news_detail?news_detail_id=' + news_detail_id,
-    // })
   },
 
   onLoad: function (options) {

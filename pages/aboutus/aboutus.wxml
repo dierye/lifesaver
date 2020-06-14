@@ -1,2 +1,28 @@
 <!--pages/aboutus/aboutus.wxml-->
-<text>pages/aboutus/aboutus.wxml</text>
+<view class="wrap">
+  <view class="logo part">
+    <view class="title">小程序LOGO:</view>
+    <image class="logoimg" src="{{logourl}}"></image>
+  </view>
+  <view class="team part">
+    <view class="title">开发团队:</view>
+    <view class="content">{{teamname}}</view>
+  </view>
+  <view class="version part">
+    <view class="title">当前版本:</view>
+    <view class="content">{{version}}</view>
+  </view>
+  <view class="update part">
+    <view class="title">上一次更新时间:</view>
+    <view class="content">{{updatetime}}</view>
+  </view>
+  <view class="contact part">
+    <view class="title">联系我们:</view>
+    <view class="content attention">小程序正处于开发阶段，可能存在问题，非常抱歉影响您的使用体验。</view>
+    <view class="content">
+    如果您遇到了不愉快的BUG，欢迎向我们的邮箱反馈
+    <text >{{email}}</text>
+    </view>
+  </view>
+
+</view>

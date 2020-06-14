@@ -10,6 +10,15 @@ Page({
     like_imgUrl: "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E7%82%B9%E8%B5%9E.png?sign=5db6e7b4c0dc5d18206e2aafa4f3a45f&t=1589511275",
     comment:[], //评论数组,
     content:"",
+    username: '',
+    hpost_comment:true,
+
+  },
+  // 点击发表评论，显示内容
+  post_comment: function (e) {
+    this.setData({
+      hpost_comment: !this.data.hpost_comment,
+    })
   },
 
   /**
@@ -23,8 +32,8 @@ Page({
       like = res.data.like
       console.log(like)
       this.setData({
-        like_imgUrl:like ? "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E7%82%B9%E8%B5%9E.png?sign=5db6e7b4c0dc5d18206e2aafa4f3a45f&t=1589511275"
-          :"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E5%B7%B2%E7%82%B9%E8%B5%9E.png?sign=1613b2d666cface40e453154c52cb7bc&t=1589511335",
+        like_imgUrl:like ? "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E5%B7%B2%E7%82%B9%E8%B5%9E.png?sign=1613b2d666cface40e453154c52cb7bc&t=1589511335"
+          :"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E7%82%B9%E8%B5%9E.png?sign=5db6e7b4c0dc5d18206e2aafa4f3a45f&t=1589511275",
           comment : res.data.comment,
         })
     })
@@ -49,8 +58,8 @@ Page({
   // 收藏点击
   clickLike(){
     this.setData({
-      like_imgUrl:like ? "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E5%B7%B2%E7%82%B9%E8%B5%9E.png?sign=1613b2d666cface40e453154c52cb7bc&t=1589511335"
-      :"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E7%82%B9%E8%B5%9E.png?sign=5db6e7b4c0dc5d18206e2aafa4f3a45f&t=1589511275",
+      like_imgUrl:like ? "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E7%82%B9%E8%B5%9E.png?sign=5db6e7b4c0dc5d18206e2aafa4f3a45f&t=1589511275"
+      :"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_news/aid_news_footer/%E5%B7%B2%E7%82%B9%E8%B5%9E.png?sign=1613b2d666cface40e453154c52cb7bc&t=1589511335",
 })
     like = !like
     wx.cloud.callFunction({
@@ -73,8 +82,17 @@ getContent(event){
     content:event.detail.value
   })
 },
+// 获取用户头像昵称等信息
+onGotUserInfo: function (e) {
+  console.log("用户昵称",e);
+  this.setData({
+    username: e.detail.userInfo.nickName,
+  })
+},
+
 // 发表评论
 publish(){
+  let username = this.data.username
   let content = this.data.content
   if(content.length < 4){
     wx.showToast({
@@ -84,7 +102,7 @@ publish(){
     return
   }
   let commentItem = {}
-  commentItem.name = "匿名用户"
+  commentItem.name = username
   commentItem.content = content
   let commentArr = this.data.comment
   commentArr.push(commentItem)

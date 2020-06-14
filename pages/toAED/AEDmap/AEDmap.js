@@ -13,8 +13,37 @@ Page({
       latitude: 23.099994,
       longitude: 113.324520,
       width: 50,
-      height: 50
+      height: 50,
+      modalHidden:true
     }]
+  },
+  toSearch(){
+    var that = this;
+    this.setData({
+      modalHidden: false
+    })
+    setTimeout(
+      function(){
+        console.log("等待3秒，优化搜索体验")
+        wx.cloud.callFunction({
+          name: "getAEDposition",
+          success: res => {
+            //console.log(res)
+            if (res.result.count == 0) {
+              wx.showModal({
+                title: '搜索失败',
+                content: '非常抱歉，暂没有当前城市的AED信息数据！',
+                showCancel: false,
+              })
+              that.setData({
+                modalHidden: true
+              })
+            }
+          }
+        })
+      }
+    ,3000)
+   
   },
   toPosition(){
     var mapCtx= wx.createMapContext('mymap', this)
@@ -51,11 +80,19 @@ Page({
       url: '../newAED/newAED',
     })
   },
+  modalCandel(){
+    this.setData({
+      modalHidden: true
+    })
+  },
   /**
    * 生命周期函数--监听页面加载
    */
   onLoad: function(options) {
     var that = this;
+    that.setData({
+      modalHidden:true
+    })
     wx.getLocation({
       type: "gcj02",
       success: function (res) {

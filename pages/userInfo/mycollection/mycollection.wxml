@@ -1,2 +1,64 @@
-<!--pages/userInfo/mycollection/mycollection.wxml-->
-<text>pages/userInfo/mycollection/mycollection.wxml</text>
+<!-- 辟谣知识收藏 -->
+<view wx:for="{{mycollection_knowledge}}" wx:key="{{index}}}">
+  <view wx:if="{{item.collect == true}}">
+        
+    <!-- 辟谣内容列表 -->
+    <view class="aid_knowledge">
+      <view bindtap="toKnowledgeDetail" data-item="{{item}}" class="aid_newslink">
+        <!-- 分割线 -->
+        <view class="divLine"></view>
+        <view class="aid_knowledge1">
+        <view class="aid_knowledge_content">
+          <view class="title"><text>辟谣：{{item.title}}</text></view>
+            
+          <view class="rumor_desc"><text>{{item.rumor_desc}}</text></view>
+    <!--       
+          <view class="zonghe">
+            <view class="favoriteNum">
+              <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E6%94%B6%E8%97%8F%20(3).png?sign=81dff584440f7f94dbe8144d8507266d&t=1585573432"></image>
+            </view>
+          
+            <view class="comment">
+              <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E8%AF%84%E8%AE%BA.png?sign=4ded74ea0fa314eee5b7a12171e1c1a9&t=1585573456"></image>
+            </view>
+            
+            <view class="share">
+              <image style="width:70rpx;height:70rpx;" src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E5%88%86%E4%BA%AB.png?sign=5be9b18e13aa87723acc97a73e579401&t=1585573474"></image>
+            </view>
+            
+          </view> -->
+         </view>
+       </view>
+      </view>
+    </view>
+  </view>
+</view>
+<!-- 新闻点赞 -->
+<view wx:for="{{mycollection_news}}" wx:key="{{index}}}">
+  <view wx:if="{{item.like == true}}">
+      <!-- 新闻内容列表 -->
+    <view class="aid_newsC">
+      <view bindtap="toNewsDetail" data-item="{{item}}" class="aid_newslink">
+        <!-- 分割线 -->
+        <view class="divLine"></view>
+        <view class="aid_newsC2">
+          <!-- 加载图片 -->
+          <view class="aid_newsC2_IMG">
+            <image src="{{item.imgSrc}}" class="aid_newsC2_image"></image>
+          </view>
+          <!-- 加载文字 -->
+          <view class="aid_newsC2_TEXT">
+            <text>{{item.desc}}</text>
+            <!-- 加载时间、浏览 -->
+          <view class="aid_newsC2_bottom">
+            <text decode="{{true}}">日期：{{item.Date}} &nbsp;&nbsp;浏览:{{item.Browse}}</text>
+          </view>
+          </view>
+        </view>
+      </view>
+    <!-- </navigator> -->
+    </view>
+  </view>
+</view>
+<!-- 分割线 -->
+        <view class="divLine"></view>

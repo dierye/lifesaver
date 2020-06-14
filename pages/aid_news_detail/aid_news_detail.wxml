@@ -42,9 +42,18 @@
       <text>{{item.content}}</text>
       </view>
     </block>
-    <!-- 发表评论 -->
-    <input class="input" bindinput="getContent" placeholder="请输入评论内容" value="{{content}}"></input>
-    <button class="input_button" type="primary" bindtap="publish"> 发表评论</button>
+    <view>
+      <view bindtap="post_comment">
+        <button open-type='getUserInfo' lang="zh_CN" bindgetuserinfo="onGotUserInfo">发表评论</button>
+      </view>
+
+      <view hidden="{{hpost_comment}}">
+        <!-- 发表评论 -->
+        <input class="input" bindinput="getContent" placeholder="请输入评论内容" value="{{content}}"></input>
+        <button class="input_button" type="primary" bindtap="publish"> 发表评论</button>
+      </view>
+    </view>
+    
     </view> 
 </view>
 

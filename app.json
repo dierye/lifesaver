@@ -32,8 +32,6 @@
     "pages/aid_game/aid_game",
     "pages/aid_game_ElectricShock/aid_game_ElectricShock",
     "pages/aid_game_CarAccident/aid_game_CarAccident",
-    "pages/aid_cehsi/aid_cehsi",
-    "pages/aid_cehsi_detail/aid_cehsi_detail",
     "pages/aid_game_Drowning/aid_game_Drowning"
   ],
   "permission": {

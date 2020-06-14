@@ -15,12 +15,21 @@ Page({
     collect_imgUrl:"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E6%94%B6%E8%97%8F%20(3).png?sign=fe4cb6c28ca9600dc9bd6a8f116da511&t=1589163617",
     comment:[], //评论数组,
     content:"",
-  },
+    username: '',
+    hpost_comment:true,
 
+  },
+  // 点击发表评论，显示内容
+  post_comment: function (e) {
+    this.setData({
+      hpost_comment: !this.data.hpost_comment,
+    })
+  },
   /**
    * 生命周期函数--监听页面加载
    */
   onLoad: function (options) {
+
     ID = options.id;
     console.log("详情页接收的id",ID);
     DB.doc(ID).get().then(res => {
@@ -76,12 +85,23 @@ Page({
     },
 // 获取用户输入的评论内容
 getContent(event){
+  // console.log("获取评论内容",event);
   this.setData({
     content:event.detail.value
   })
 },
+
+// 获取用户头像昵称等信息
+onGotUserInfo: function (e) {
+  console.log("用户昵称",e);
+  this.setData({
+    username: e.detail.userInfo.nickName,
+  })
+},
+
 // 发表评论
 publish(){
+  let username = this.data.username
   let content = this.data.content
   if(content.length < 4){
     wx.showToast({
@@ -91,11 +111,12 @@ publish(){
     return
   }
   let commentItem = {}
-  commentItem.name = "匿名用户"
+  commentItem.name = username
+  // commentItem.name = "匿名用户"
   commentItem.content = content
   let commentArr = this.data.comment
   commentArr.push(commentItem)
-  console.log("添加后的评论数组",commentArr)
+  // console.log("添加后的评论数组",commentArr)
   wx.showLoading({
     title: '发表中···',
   })

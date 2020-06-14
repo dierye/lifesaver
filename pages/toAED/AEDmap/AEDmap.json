@@ -1,4 +1,6 @@
 {
-  "usingComponents": {},
+  "usingComponents": {
+    "zy-modal": "../../../component/zy-modal/zy-modal"
+  },
   "navigationBarTitleText": "AED地图"
 }
