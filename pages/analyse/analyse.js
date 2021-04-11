@@ -30,7 +30,7 @@ Page({
     bodySexUrls: [],
     saveflag: false //是否保存数据到数据库中
   },
-  toReportPage(){
+  toReportPage() {
     wx.navigateTo({
       url: './report/report',
     })
@@ -38,7 +38,7 @@ Page({
   /**
    * 生命周期函数--监听页面加载
    */
-  onLoad: function(options) {
+  onLoad: function (options) {
     this.setData({
       bodySexUrls: this.data.bodyUrls.male,
       bodyurl: this.data.bodyUrls.male[1]
@@ -62,55 +62,48 @@ Page({
     }
   },
   changeImg() {
-    switch (this.data.result) {
-      case 1:
-        this.setData({
-          bodyurl: this.data.bodySexUrls[0]
-        });
-        break;
-      case 2:
-        this.setData({
-          bodyurl: this.data.bodySexUrls[1]
-        });
-        break;
-      case 3:
-        this.setData({
-          bodyurl: this.data.bodySexUrls[2]
-        });
-        break;
-      case 4:
-        this.setData({
-          bodyurl: this.data.bodySexUrls[3]
-        });
-        break;
-      default:
-        this.setData({
-          bodyurl: this.data.bodyUrls.male[1]
-        });
-        break;
-    }
+    let result = this.data.result
+    this.setData({
+      bodyurl: this.data.bodySexUrls[result - 1]
+    });
   },
   weightSlider(e) {
     this.setData({
-      weight: parseFloat (e.detail.value.toFixed(2) ) 
+      weight: parseFloat(e.detail.value.toFixed(2))
+    })
+    this.getBMIdata();
+    this.setData({
+      showadviceview: 'none'
     })
   },
   heightSlider(e) {
     this.setData({
       height: e.detail.value
     })
+    this.getBMIdata();
+    this.setData({
+      showadviceview: 'none'
+    })
   },
   weightInput(e) {
     this.setData({
       weight: e.detail.value
+    })
+    this.getBMIdata();
+    this.setData({
+      showadviceview: 'none'
     })
   },
   heightInput(e) {
     this.setData({
       height: e.detail.value
     })
+    this.getBMIdata();
+    this.setData({
+      showadviceview: 'none'
+    })
   },
-  getBMIdata() {
+  getBMIResutl() {
     var that = this;
     wx.showModal({
       title: '是否保存',
@@ -121,42 +114,48 @@ Page({
         } else if (res.cancel) {
           that.data.saveflag = false;
         }
-        wx.cloud.callFunction({
-          name: 'calBMI',
-          data: {
-            weight: that.data.weight,
-            height: that.data.height
-          },
-          success: res => {
-            console.log(res);
-            that.setData({
-              BMIdata: res.result.BMIdata,
-              adviceMsg: res.result.returnMsg,
-              minweight: res.result.minWeight,
-              maxweight: res.result.maxWeight,
-              result: res.result.result,
-              showadviceview: 'block'
-            })
-            that.changeImg();
-            if (that.data.saveflag) {
-              wx.cloud.callFunction({
-                name: 'saveBodyData',
-                data: {
-                  weight: that.data.weight,
-                  height: that.data.height,
-                  BMI: that.data.BMIdata,
-                  result: that.data.result
-                },
-                success:res=>{
-                  console.log(res)
-                }
-              })
-            }
-          },
-          fail(err) {
-            console.log(err)
-          }
+        that.getBMIdata();
+        that.setData({
+          showadviceview: 'block'
         })
+        if (that.data.saveflag) {
+          wx.cloud.callFunction({
+            name: 'saveBodyData',
+            data: {
+              weight: that.data.weight,
+              height: that.data.height,
+              BMI: that.data.BMIdata,
+              result: that.data.result
+            },
+            success: res => {
+              console.log(res)
+            }
+          })
+        }
+      },
+      fail(err) {
+        console.log(err)
+      }
+    })
+  },
+  getBMIdata() {
+    var that = this;
+    wx.cloud.callFunction({
+      name: 'calBMI',
+      data: {
+        weight: that.data.weight,
+        height: that.data.height
+      },
+      success: res => {
+        //console.log(res);
+        that.setData({
+          BMIdata: res.result.BMIdata,
+          adviceMsg: res.result.returnMsg,
+          minweight: res.result.minWeight,
+          maxweight: res.result.maxWeight,
+          result: res.result.result,
+        })
+        that.changeImg();
       },
       fail(err) {
         console.log(err)
@@ -167,49 +166,49 @@ Page({
   /**
    * 生命周期函数--监听页面初次渲染完成
    */
-  onReady: function() {
+  onReady: function () {
 
   },
 
   /**
    * 生命周期函数--监听页面显示
    */
-  onShow: function() {
+  onShow: function () {
 
   },
 
   /**
    * 生命周期函数--监听页面隐藏
    */
-  onHide: function() {
+  onHide: function () {
 
   },
 
   /**
    * 生命周期函数--监听页面卸载
    */
-  onUnload: function() {
+  onUnload: function () {
 
   },
 
   /**
    * 页面相关事件处理函数--监听用户下拉动作
    */
-  onPullDownRefresh: function() {
+  onPullDownRefresh: function () {
 
   },
 
   /**
    * 页面上拉触底事件的处理函数
    */
-  onReachBottom: function() {
+  onReachBottom: function () {
 
   },
 
   /**
    * 用户点击右上角分享
    */
-  onShareAppMessage: function() {
+  onShareAppMessage: function () {
 
   }
 })

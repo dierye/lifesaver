@@ -1,4 +1,7 @@
 // pages/index/newAED/newAED.js
+var QQMapWX = require('../../../utils/qqmap-wx-jssdk.min.js');
+var qqmapsdk;
+
 const db = wx.cloud.database();
 Page({
 
@@ -13,7 +16,7 @@ Page({
     showflag: 'none',
     checkflag: false,
     citysIndex: [0, 0, 0], //给一个初始值索引，因为有三列，所以3个0
-    region: ['省', '市', '区'],
+    region: ['省', '市', '区',''],
   },
   //上传图片
   chuantupian() {
@@ -35,8 +38,8 @@ Page({
   //定位到当前位置
   getPosition(e) {
     var that = this;
-    if (this.data.checkflag == false) {
-      this.setData({
+    if (that.data.checkflag == false) {
+      that.setData({
         checkflag: true,
         showflag: 'block'
       })
@@ -51,6 +54,32 @@ Page({
               longitude: res.longitude
             }]
           })
+          //根据获取到的经纬度信息获取地理信息
+          //需要用到腾讯位置服务SDK
+          qqmapsdk.reverseGeocoder({
+            location: {
+              latitude: that.data.latitude,
+              longitude: that.data.longitude
+            },
+            success: function (res) {
+              console.log(res);
+              let province = res.result.ad_info.province
+              let city = res.result.ad_info.city
+              let district = res.result.address_component.district
+              let address=res.result.address_component.street_number
+              //console.log(province);
+              that.setData({
+                region:[province,city,district,address],
+              })
+      
+            },
+            fail: function (res) {
+              console.log(res);
+            },
+            complete: function (res) {
+              // console.log(res);
+            }
+          });
         }
       })
     } else {
@@ -172,6 +201,9 @@ Page({
     this.setData({
       imgUrls:[]
     })
+    qqmapsdk = new QQMapWX({
+      key: 'GBQBZ-EYTW3-66E3Z-3H4U3-GOXV6-SYFLM' //这里自己的secret秘钥进行填充
+    });
   },
 
   /**

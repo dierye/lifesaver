@@ -1,6 +1,6 @@
 /* pages/index/AEDuse/AEDuse.wxss */
 page{
-  background-color: #e6e4e3;
+  background-color: #f9f9f9;
 }
 .container{
   padding: 0;

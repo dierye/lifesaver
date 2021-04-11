@@ -1,4 +1,7 @@
 {
-  "usingComponents": {},
-  "navigationBarTitleText": "AED地图"
+  "usingComponents": {
+    "i-collapse": "../../../iview/collapse/index",
+    "i-collapse-item": "../../../iview/collapse-item/index"
+},
+  "navigationBarTitleText": "公共AED"
 }

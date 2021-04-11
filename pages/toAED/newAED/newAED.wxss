@@ -1,5 +1,7 @@
 /* pages/index/newAED/newAED.wxss */
-
+page {
+  background-color:#f9f9f9;
+}
 .reportform {
   width: 90%;
   margin: auto;
@@ -75,6 +77,10 @@ radio .wx-radio-input.wx-radio-input-checked::before{
   display: inline-block;
   margin: 0 20rpx;
 }
+.imgs{
+  padding-top: 20rpx;
+  padding-bottom: 20rpx;
+}
 .myimgs {
   width: 250rpx;
   border: solid 2rpx #666;
@@ -83,20 +89,25 @@ radio .wx-radio-input.wx-radio-input-checked::before{
   margin: 15rpx;
   height: 200rpx;
   line-height: 40rpx;
+  font-size: small;
 }
 /* 表单类通用*/
 
 .subClass_btn2 {
   margin-top: 40rpx;
-  width: 60%;
+  width: 90%;
   height: 80rpx;
   line-height: 80rpx;
   font-size: 30rpx;
+  border-radius: 40rpx;
   color: #fff;
-  background: #20bd03;
+  background: #f23030;
   margin-bottom: 100rpx;
+}
+.subClass_hover_btn{
+  background: #FF9999;
 }
 #mymap{
   margin: auto;
-  border: solid 5rpx #20bd03;
+  border: solid 5rpx #00c172;
 }

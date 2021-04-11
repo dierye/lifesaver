@@ -1,21 +1,37 @@
 <!--pages/index/AEDuse/AEDuse.wxml-->
 <view class="container">
+  <i-collapse name="name4">
+    <i-collapse-item title="心脏骤停" name="name1">
+      <view slot="content">
+        <text>心脏骤停可能发生于任何时间、任何地点、任何人心脏骤停（SCA：是指各种原因引起的心脏跳动异常，导致缺乏有效血流灌注，引起全身严重缺氧、缺血；患者表现为突然晕厥（突发时毫无征兆），意识丧失，呼吸、脉搏停止，若几分钟内得不到抢救便会死亡，即心源性猝死。</text>
+      </view>
+    </i-collapse-item>
+    <i-collapse-item title="自动体外除颤仪（AED）" name="name2">
+      <view slot="content">
+        <text>自动体外除颤仪（AED）是一种便携式的医疗设备，它可以诊断特定的心律失常，并且给予电击除颤，是可被非专业人员使用的用于抢救心源性猝死患者的医疗设备。</text>
+        <image
+          src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/AED.png?sign=158dae9b2065755bb766a9e4ef0d6b2b&t=1583692431">
+        </image>
+      </view>
+    </i-collapse-item>
+    <i-collapse-item title="注意事项" name="name3">
+      <view class="warning" slot="content">
+        <view style="color:red;font-weight:bold;">注意事项</view>
+        <view wx:for="{{attentions}}" wx:key="index">{{item}}</view>
+      </view>
+    </i-collapse-item>
+    <i-collapse-item title="使用步骤" name="name4">
+      <view class="steps" wx:for="{{steps}}" wx:key="name" slot="content">
+        <view class="title">{{item.name}}</view>
+        <view>{{item.detail}}</view>
+        <image src="{{item.url}} "></image>
+      </view>
+    </i-collapse-item>
+  </i-collapse>
   <view class="text">
-    <view>
-      <text>心脏骤停可能发生于任何时间、任何地点、任何人心脏骤停（SCA：是指各种原因引起的心脏跳动异常，导致缺乏有效血流灌注，引起全身严重缺氧、缺血；患者表现为突然晕厥（突发时毫无征兆），意识丧失，呼吸、脉搏停止，若几分钟内得不到抢救便会死亡，即心源性猝死。</text>
-    </view>
-    <view>
-      <text>自动体外除颤仪（AED）是一种便携式的医疗设备，它可以诊断特定的心律失常，并且给予电击除颤，是可被非专业人员使用的用于抢救心源性猝死患者的医疗设备。</text>
-      <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/AED.png?sign=158dae9b2065755bb766a9e4ef0d6b2b&t=1583692431"></image>
-    </view>
+
+
   </view>
-  <view class="warning">
-    <view style="color:red;font-weight:bold;">注意事项</view>
-    <view wx:for="{{attentions}}" wx:key="index">{{item}}</view>
-  </view>
-  <view class="steps" wx:for="{{steps}}" wx:key="name">
-    <view class="title">{{item.name}}</view>
-    <view>{{item.detail}}</view>
-    <image src="{{item.url}} "></image>
-  </view>
+
+
 </view>

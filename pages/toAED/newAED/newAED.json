@@ -1,4 +1,10 @@
 {
-  "usingComponents": {},
+  "usingComponents": {
+    "i-input": "../../../iview/input/index",
+    "i-panel": "../../../iview/panel/index",
+    "i-button": "../../../iview/button/index",
+    "i-radio-group": "../../../iview/radio-group/index",
+    "i-radio": "../../../iview/radio/index"
+  },
   "navigationBarTitleText": "AED地图"
 }

@@ -7,7 +7,7 @@
   <view class="paramInput">
   <view>
     <view class="getBMI">
-    <button bindtap="getBMIdata" class="calBtn" type="primary">计算</button>
+    <button bindtap="getBMIResutl" class="calBtn" type="primary">分析</button>
     <view class="adviceview" style="display:{{showadviceview}};">
       <view class="analysis">您的BMI指数为：
         <text style="color:red;font-weight:bold;">{{BMIdata}}</text>
@@ -32,16 +32,19 @@
         <radio value="female">女</radio>
       </radio-group>
     </view>
+
     <view class="items">
       <text> 体重：</text>
       <input class="weightdata inputdata" bindinput="weightInput" type="number" value="{{weight}}"></input>kg（千克、公斤）
       <slider min="30" max="150" step="0.1" class="weigt" bindchange="weightSlider" value="{{weight}}"></slider>
     </view>
+
     <view class="items">
       <text>身高：</text>
       <input class="heightdata inputdata" bindinput="heightInput" type="number" value="{{height}}"></input>cm（厘米）
       <slider min="100" max="250" step="1" class="height" bindchange="heightSlider" value="{{height}}"></slider>
     </view>
   </view>
+
   <view class="showreport" bindtap="toReportPage">查看近期分析记录</view>
 </view>

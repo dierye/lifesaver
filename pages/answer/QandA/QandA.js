@@ -21,7 +21,10 @@ Page({
     passtimes: 0, //通过次数
     topscore: 0,
     isDisabled:false,  //为false时按钮可用，true时按钮禁用
-    isNextShow: 'none' //显示和隐藏下一题按钮
+    isNextShow: 'none', //显示和隐藏下一题按钮
+
+    checkimg:"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/rightanswer.png?sign=191df3f45a5d2ba44652034ea05cf3fc&t=1592142439",
+    answercolor:"#9c3"
   },
   //选项点击操作
   Select: function(e) {
@@ -35,9 +38,15 @@ Page({
     //答案正确
     if (right_answer.indexOf(select) != -1) {
       this.setData({
+        answercolor:"#9c3",
+        checkimg:"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/rightanswer.png?sign=191df3f45a5d2ba44652034ea05cf3fc&t=1592142439",
         grade: this.data.grade + (100 / this.data.questionnum), //得分+10
       })
-
+    }else{
+      this.setData({
+        answercolor:"#d81e06",
+        checkimg:"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/wronganswer.png?sign=4b8371136b32e5fb63e502b6fd571aec&t=1592142225"
+      })
     }
     this.setData({
       rightAnswer: right_answer,

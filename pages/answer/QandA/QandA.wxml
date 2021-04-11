@@ -14,9 +14,9 @@
   </view>
   <view class="OK">
     <view class="right">
-    <image src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/icons/rightanswer.png" style="width:60rpx; height:60rpx;" ></image>
+    <image src="{{checkimg}} " style="width:60rpx; height:60rpx;" ></image>
     答案：
-      <text>{{rightAnswer}}</text>
+      <text style="color:{{answercolor}}">{{rightAnswer}}</text>
     </view>
     <view class="next" style="display:{{isNextShow}};" bindtap="toNext">{{canAnswer}}
     <image src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/icons/next.png" style="width:75rpx; height:40rpx;"  ></image>

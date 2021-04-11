@@ -1,6 +1,7 @@
 {
   "usingComponents": {
-    "zy-modal": "../../../component/zy-modal/zy-modal"
+    "zy-modal": "../../../component/zy-modal/zy-modal",
+    "i-notice-bar": "../../../iview/notice-bar/index"
   },
   "navigationBarTitleText": "AED地图"
 }
