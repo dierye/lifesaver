@@ -1,6 +1,7 @@
 // pages/community/community.js
 //input.js
 var status = true;
+const { $Toast } = require('../../iview/base/index');
 Page({
   data: {
     focus: false,
@@ -10,18 +11,25 @@ Page({
 
     wx.makePhoneCall({
 
-      phoneNumber: '18324611668',
+      phoneNumber: '12312345678',
 
     })
   },
   warnShow: function (event) {
     status = false
     this.setData({ status: status })　　　　//setData方法可以建立新的data属性，从而起到跟视图实时同步的效果
+    wx.showToast({
+      title: '长按进行呼叫',
+      icon: 'none',
+      duration: 4000
+    })
   },
-  toastHide: function (event) {
-    status = true
-    this.setData({ status: status })
-  },
+  // toastHide: function (event) {
+  //   status = true
+  //   this.setData({ status: status })
+    
+  // },
+  
   /*touchStart: function (e) {
 
     var that = this;
