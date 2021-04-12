@@ -10,8 +10,7 @@
   欢迎来到<span>急救知识答题系统</span>，系统将随机从题库中抽取10道题，每题10分，满分100分，80分通过测试。
   系统会记录您的通过次数，努力答题吧！！
 </view>
-<view bindtap="StartButton" class="usermotto">
-      <view class="button-sp-area">
-        <button class="weui-btn" type="primary" plain="true">开始</button>
-      </view>
+<view class="startBtn">
+  <i-button bind:click="StartButton" type="primary" shape="circle" size="large">开始</i-button>
 </view>
+

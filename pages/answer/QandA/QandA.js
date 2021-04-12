@@ -13,14 +13,17 @@ Page({
     questionnum: 10, //总数
     index: 0, //下标
     canAnswer: '下一题', //下一题或者完成答题
+    isFinish:true,   //是否启用结束答题按钮
     passscore: 80, //80 通过
     rightAnswer: '___',
     answertimes: 0, //答题次数
 
-    net: [],
+    net: [],  //保存问题和答案
+    answerIndex:[],   //保存哪个问题已经回答了
     passtimes: 0, //通过次数
     topscore: 0,
     isDisabled:false,  //为false时按钮可用，true时按钮禁用
+    isShowAnswer:'none',   //是否显示答案
     isNextShow: 'none', //显示和隐藏下一题按钮
 
     checkimg:"https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/rightanswer.png?sign=191df3f45a5d2ba44652034ea05cf3fc&t=1592142439",
@@ -50,45 +53,54 @@ Page({
     }
     this.setData({
       rightAnswer: right_answer,
-      isDisabled:true,   //按钮禁用
-      isNextShow: 'inline-block'
+      isShowAnswer:'flex',
+      isDisabled:true,   //选项按钮禁用
+      isNextShow: 'inline-block',
     })
+    //console.log(this.data.index)
+    this.data.answerIndex.push(this.data.index)  //添加下标值到数组answerIndex中，表示已经答题
   },
-  toNext() { //点击跳转下一题
-    var self = this;
-    self.setData({
-      rightAnswer: '___',
-      isNextShow:'none',
-      isDisabled: false,  //按钮可用
-    })
-    if (this.data.index == this.data.questionnum - 2) {
+  setAnswer(){
+
+  },
+  changeQuestion(e){
+    console.log(e)
+    if(e.detail.type=="next"){
+      this.toNext();
+    }else{
+      this.toPrev();
+    }
+   
+    let answerIndex=this.data.answerIndex;
+    let index=this.data.index
+    if(answerIndex.indexOf(index)!=-1){
       this.setData({
-        canAnswer: '完成答题'      //下一题提示完成答题，计算分数
+        isShowAnswer:'flex',
+        isDisabled: true,  //选项按钮不可用
+      })
+    }else{
+      this.setData({
+        isShowAnswer:'none',
+        isDisabled: false,  //选项按钮可用
       })
     }
-    //不是最后一道题，跳转下一题
-    if (this.data.index < this.data.questionnum - 1) {
-        self.NextQuestion(); 
-    }
-    //最后一道题
-    else if (this.data.index == this.data.questionnum - 1) {
-        self.GoEnd(); 
+    if (index == this.data.questionnum - 1) {
+      this.setData({
+        isFinish:false  //结束答题按钮可用
+      })
     }
   },
+  toPrev(){
+    this.setData({
+      index: this.data.index - 1,
+    })
+  },
   //跳转下一道题
-  NextQuestion: function() {
-    //不是最后一道题
-    if (this.data.index < this.data.questionnum - 1) {
+  toNext() {
       this.setData({
         index: this.data.index + 1,
       })
-    }
-    //最后一道题
-    if (this.data.index == this.data.questionnum - 1) {
-      this.setData({
-        index: this.data.index,
-      })
-    }
+
   },
   //跳转结束页面
   GoEnd: function() {
@@ -166,7 +178,7 @@ Page({
     wx.cloud.callFunction({
       name:'getQuestions',
       success:res=>{
-        //console.log(res)
+        //console.log(res.result.rst.data)
         _this.setData({
           net:res.result.rst.data,
           questionnum:res.result.rst.data.length

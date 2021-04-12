@@ -17,5 +17,7 @@
     <view class="passrate">{{passrate}}<text>%</text></view>
     <view class="txt">通过率</view>
     </view>
-    <view class="goto" bindtap="toAnswer">前往答题</view>
+    <view class="goto" >
+      <i-button bind:click="toAnswer" type="success" size="large">前往答题</i-button>
+    </view>
 </view>

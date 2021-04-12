@@ -36,7 +36,7 @@
 			<view class="operate" bindtap="toSearch">
 				<view class="search">
 					附近的公共AED
-					<image style="width:80rpx;height:80rpx;"
+					<image style="width:60rpx;height:60rpx;"
 						src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/search.png?sign=a8edb273581b77b2193bc1ada3ca8ec3&t=1583684760">
 						搜索</image>
 				</view>
@@ -44,7 +44,7 @@
 			<view class="operate" bindtap="toUse">
 				<view class="use">
 					快速学会使用AED
-					<image style="width:80rpx;height:80rpx;"
+					<image style="width:60rpx;height:60rpx;"
 						src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/AEDuse.png?sign=cf1f66e05c4bb6da0ae7022a1117c2ee&t=1583684891">
 						教程</image>
 				</view>
@@ -52,7 +52,7 @@
 			<view class="operate" bindtap="toReport">
 				<view class="report">
 					我发现了新的公共AED！！上传信息
-					<image style="width:80rpx;height:80rpx;"
+					<image style="width:60rpx;height:60rpx;"
 						src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/find.png?sign=ba0b6824843b9097d24f5b333a0173a6&t=1583684877">
 						新发现</image>
 				</view>

@@ -1,7 +1,7 @@
 /* pages/userInfo/answerrecord/answerrecord.wxss */
 page{
   padding: 0;
-  background-color: #f3f3f3;
+  background-color: #f9f9f9;
 }
 .container{
   width:80%;
@@ -66,9 +66,4 @@ page{
   width: 50%;
   margin-top: 70rpx;
   text-align: center;
-  color: white;
-  height: 100rpx;
-  line-height: 100rpx;
-  border-radius: 20rpx;
-  background-color: #009966;
 }

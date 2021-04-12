@@ -1,25 +1,39 @@
 <!--pages/answer/QandA/QandA.wxml-->
-<view class="headText">
-  <view class="grade"> 得分：{{grade}}</view>
-  <view class="qnum"> 题目：{{index+1}}/{{questionnum}}</view>
-</view>
-<view class="line"></view>
-<view>
-  <view class="question">{{index+1}}、{{net[index].question}}</view>
-  <view class="answers">
-    <button id="A" disabled="{{isDisabled}}" bindtap="Select">A、{{net[index].answer1}}</button>
-    <button id="B" disabled="{{isDisabled}}" bindtap="Select">B、{{net[index].answer2}}</button>
-    <button id="C" disabled="{{isDisabled}}" bindtap="Select">C、{{net[index].answer3}}</button>
-    <button id="D" disabled="{{isDisabled}}" bindtap="Select">D、{{net[index].answer4}}</button>
+<view class="content">
+  <view class="headText">
+    <view class="grade"> 得分：{{grade}}</view>
+    <i-button class="finish" disabled="{{isFinish}}" bind:click="GoEnd" type="success" inline>结束答题</i-button>
   </view>
-  <view class="OK">
-    <view class="right">
-    <image src="{{checkimg}} " style="width:60rpx; height:60rpx;" ></image>
-    答案：
-      <text style="color:{{answercolor}}">{{rightAnswer}}</text>
+  <view class="line"></view>
+  <i-panel title="{{index+1}}、{{net[index].question}}">
+    <view class="answers">
+      <i-button id="A" disabled="{{isDisabled}}" bind:click="Select" type="ghost" size="large">A、{{net[index].answer1}}
+      </i-button>
+      <i-button id="B" disabled="{{isDisabled}}" bind:click="Select" type="ghost" size="large">B、{{net[index].answer2}}
+      </i-button>
+      <i-button id="C" disabled="{{isDisabled}}" bind:click="Select" type="ghost" size="large">C、{{net[index].answer3}}
+      </i-button>
+      <i-button id="D" disabled="{{isDisabled}}" bind:click="Select" type="ghost" size="large">D、{{net[index].answer4}}
+      </i-button>
     </view>
-    <view class="next" style="display:{{isNextShow}};" bindtap="toNext">{{canAnswer}}
-    <image src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/icons/next.png" style="width:75rpx; height:40rpx;"  ></image>
-    </view>
+  </i-panel>
+  <view class="OK" style="display:{{isShowAnswer}}">
+    <image src="{{checkimg}} " style="width:60rpx; height:60rpx;"></image>
+    <text>正确答案：</text>
+    <text class="right" style="color:{{answercolor}}">{{rightAnswer}}</text>
+    <!--<view class="next" style="display:{{isNextShow}};" bindtap="toNext">{{canAnswer}}
+      <image src="cloud://main-wc2xz.6d61-main-wc2xz-1259126940/daquan/icons/next.png"
+        style="width:75rpx; height:40rpx;"></image>
+    </view>-->
   </view>
+  <i-page current="{{ index+1 }}" total="{{questionnum}}" bind:change="changeQuestion" class="page-view">
+    <view slot="prev">
+      <i-icon type="return"></i-icon>
+      上一题
+    </view>
+    <view slot="next">
+      下一题
+      <i-icon type="enter"></i-icon>
+    </view>
+  </i-page>
 </view>

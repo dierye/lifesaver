@@ -30,6 +30,12 @@ Page({
       url: '../aid_game/aid_game',
     })
   },
+  aedMap(){
+    wx.navigateTo({
+      url: '../toAED/AEDmap/AEDmap',
+    })
+  
+  },
   /**
    * 生命周期函数--监听页面加载
    */

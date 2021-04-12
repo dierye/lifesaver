@@ -1,0 +1,65 @@
+{
+  "setting": {},
+  "condition": {
+    "plugin": {
+      "list": []
+    },
+    "game": {
+      "list": []
+    },
+    "gamePlugin": {
+      "list": []
+    },
+    "miniprogram": {
+      "list": [
+        {
+          "id": -1,
+          "name": "社区",
+          "pathName": "pages/community/community",
+          "query": "",
+          "scene": null
+        },
+        {
+          "id": -1,
+          "name": "我的",
+          "pathName": "pages/index/index",
+          "query": "",
+          "scene": null
+        },
+        {
+          "id": -1,
+          "name": "个人信息",
+          "pathName": "pages/userInfo/personaldata/personaldata",
+          "query": "",
+          "scene": null
+        },
+        {
+          "id": -1,
+          "name": "pages/toAED/AEDmap/AEDmap",
+          "pathName": "pages/toAED/AEDmap/AEDmap",
+          "query": "",
+          "scene": null
+        },
+        {
+          "id": -1,
+          "name": "关于",
+          "pathName": "pages/aboutus/aboutus",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/answer/index/index",
+          "pathName": "pages/answer/index/index",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "pages/answer/QandA/QandA",
+          "pathName": "pages/answer/QandA/QandA",
+          "query": "",
+          "scene": null
+        }
+      ]
+    }
+  }
+}

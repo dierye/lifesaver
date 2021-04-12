@@ -1,13 +1,14 @@
 /* pages/answer/index/index.wxss */
 page{
-  background-color:#f9f8f7; 
+  background-color:#f9f9f9; 
 }
 .title{
   text-align: center;
   font-family: Arial, Helvetica, sans-serif;
   font-size:55rpx;
-  margin-bottom: 30rpx;
-  margin-top: 100rpx;
+  font-weight: bold;
+  margin-bottom: 50rpx;
+  margin-top: 50rpx;
 }
 .userinfo{
   text-align: center;
@@ -42,4 +43,10 @@ page{
 }
 .usermotto{
   margin-top: 150rpx;
+}
+
+.startBtn{
+  width: 90%;
+  margin:  auto;
+  margin-top: 100rpx;
 }

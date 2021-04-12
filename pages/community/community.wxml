@@ -1,15 +1,19 @@
 <!--pages/community/community.wxml-->
 <view class='btns'>
-<button class='attention' bindtap="aidKnowledge">
-<image src='../icons/community/attention.png'> </image><text>急救知识辟谣</text>
-</button>
-<button class='news' bindtap="aidNews">
-<image src='../icons/community/news.png'></image><text>急救新闻播报</text> 
-</button>
-<button class='answer' bindtap="answerBtn">
-<image src='../icons/community/answer.png'></image><text>急救知识答题</text>
-</button>
-<button class='game' bindtap="aidGame">
-<image src='../icons/community/game.png'></image><text>急救模拟游戏</text>
-</button>
+  <button class='attention' bindtap="aidKnowledge">
+    <image src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/community/attention.png?sign=67eff2a3ab426b8b691a10c69f99be8d&t=1618248504'> </image><text>急救知识辟谣</text>
+  </button>
+  <button class='news' bindtap="aidNews">
+    <image src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/community/news.png?sign=61a60635548ca5a598944c4757a3270e&t=1618248515'></image><text>急救新闻播报</text>
+  </button>
+  <button class='answer' bindtap="answerBtn">
+    <image src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/community/answer.png?sign=6cd44a585140eaee0ff4cde6e08acc3e&t=1618248492'></image><text>急救知识答题</text>
+  </button>
+  <button class='game' bindtap="aidGame">
+    <image src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/community/game.png?sign=6f9a0fe3ba167ce612471bbdf0fedbf8&t=1618248478'></image><text>急救模拟游戏</text>
+  </button>
+  <button class='map' bindtap="aedMap">
+    <image src='https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/community/map.png?sign=5e9609341d811e639295aa2ec85254d5&t=1618248437'></image><text>AED地图</text>
+  </button>
+  <button class='blank' ></button>
 </view>

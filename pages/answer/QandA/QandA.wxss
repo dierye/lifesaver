@@ -1,23 +1,21 @@
 /* pages/answer/QandA/QandA.wxss */
 
 page {
-  background-color: #f9f8f7;
+  background-color: #fff;
 }
 
 .headText {
   width: 90%;
-  margin: auto;
-  margin-top: 50rpx;
-}
+  margin-top: 25rpx;
+  padding-left: 5%;
+  padding-right: 5%;
 
-.grade {
-  float: left;
-}
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
-.qnum {
-  float: right;
+  font-size: 40rpx;
 }
-
 .line {
   clear: both;
   padding-top: 20rpx;
@@ -38,29 +36,27 @@ page {
 
 .answers button {
   margin-bottom: 40rpx;
-  width: 80%;
   text-align: left;
 }
 
 .OK {
-  width: 80%;
+  width: 90%;
   margin: auto;
-  margin-top: 100rpx;
+  margin-top: 50rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10rpx;
 }
 .OK image{
-  vertical-align: middle;
+  margin-right: 30rpx;
 }
-.right text {
+.right {
   color: #9c3;
   font-weight: bold;
   font-size: 60rpx;
 }
 
-.right {
-  width: 49%;
-  text-align: left;
-  display: inline-block;
-}
 
 .next {
   width: 49%;
@@ -68,4 +64,10 @@ page {
   display: inline-block;
   color:#1296db;
   text-decoration: underline;
+}
+.page-view{
+  width: 100%;
+  position: fixed;
+  bottom: 30rpx;
+  left: 0;
 }

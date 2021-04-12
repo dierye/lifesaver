@@ -42,9 +42,9 @@ App({
         }
       }
     })
-    /*wx.setEnableDebug({
-      enableDebug: true,
-    })*/
+    wx.setEnableDebug({
+      enableDebug: false,
+    })
   },
   globalData: {
     userInfo: null,

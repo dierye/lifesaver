@@ -1,9 +1,14 @@
 <!--pages/answer/end/end.wxml-->
 
-<view class="both" >
-  <image  class="img"  src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/images/%E5%A4%B1%E8%B4%A5.png?sign=ff65511dcb4db8f0a904249bebc4b3e4&t=1582894832"></image>
+<view class="both">
+  <image class="img"
+    src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/images/%E5%A4%B1%E8%B4%A5.png?sign=ff65511dcb4db8f0a904249bebc4b3e4&t=1582894832">
+  </image>
   <view class="text">很遗憾，您没能通过测试，继续学习再来挑战吧！</view>
   <view class="text">你的得分：{{getgrade}}</view>
   <view class="text">目前总通过次数：{{passtimes}}</view>
-  <button bindtap="Again" class="again">再答一次</button><button bindtap="backCommunity" class="back">返回社区</button>
+  <view class="btns">
+    <i-button bind:click="Again" type="success" shape="circle" size="large">再答一次</i-button>
+    <i-button bind:click="backCommunity" type="warning" shape="circle" size="large">返回社区</i-button>
+  </view>
 </view>
