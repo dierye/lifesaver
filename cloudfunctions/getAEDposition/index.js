@@ -30,7 +30,7 @@ exports.main = async (event, context) => {
         borderWidth: "1px",
         borderColor: "#07c160",
       },
-      iconPath: "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/mapicon/locate_red.png?sign=32d299b830022ab6dc7232f68d5b0085&t=1592156638"
+      iconPath: "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/mapicon/location_red.png?sign=7002919cbb4552d33dbb265ad6c09f6f&t=1618307799"
     },{
       latitude: 28.68242,
       longitude: 115.961316,
@@ -44,7 +44,7 @@ exports.main = async (event, context) => {
         borderWidth: "1px",
         borderColor: "#07c160",
       },
-      iconPath: "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/mapicon/locate_red.png?sign=32d299b830022ab6dc7232f68d5b0085&t=1592156638"
+      iconPath: "https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/mapicon/location_red.png?sign=14e1388130de77b8a6123fc63d4ec995&t=1618307928"
     }],
     count: 2
   }
