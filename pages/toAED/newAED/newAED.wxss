@@ -64,7 +64,7 @@ radio .wx-radio-input.wx-radio-input-checked::before{
   height: 150rpx;
   border: solid 4rpx #aaa;
   margin: 0 20rpx;
-  background-image:url('https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/icons/indexicons/AED.png?sign=f71536c5b4bfcc3fad8a597c2bc7d342&t=1583993343');
+  background-image:url('https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/daquan/images/AEDSite.jpg?sign=00a01dfdd88f188cb0206d37ae577131&t=1618246288');
   background-repeat:no-repeat; 
   background-size:100% 100%; 
   position: relative;

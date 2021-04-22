@@ -1,4 +1,6 @@
 {
-  "usingComponents": {},
+  "usingComponents": {
+    "i-button": "../../../iview/button/index"
+  },
   "navigationBarTitleText": "答题系统"
 }
