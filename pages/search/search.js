@@ -79,18 +79,45 @@ search(key){
   /**
    * 生命周期函数--监听页面加载
    */
-  onLoad: function (options) {
+  onLoad: async function (options) {
     var that = this;
-    DB.get({
-      //如果查询成功的话    
-      success(res) {
-      //  console.log(res.data)
-        //这一步很重要，给ne赋值，没有这一步的话，前台就不会显示值      
-        that.setData({
-          array: res.data
-        })
-      }
-    })
+    
+    const total = await (await DB.count()).total
+    const batchTimes = Math.ceil(total / 20)
+    console.log(batchTimes) 
+    let arraypro = []
+    let x = 0 
+    for (let i = 0; i < batchTimes; i++) {
+      //分组获取
+      DB.skip(i * 20).get({
+        success: function (res) {
+          x += 1
+          // 20个20个的获取 最后一次不够20 那就是剩下的
+          for (let j = 0; j < res.data.length; j++) {
+            arraypro.push(res.data[j])
+          }
+          //判断是否是最后一次，如果是说明已经不用再继续获取了，这时候就可以赋值了
+          if (x == batchTimes) {
+            console.log(arraypro)
+            that.setData({
+              array: arraypro
+            })
+            console.log(that.data.array)
+          }
+        }
+      })
+    }
+  
+    // DB.get({
+    //   //如果查询成功的话    
+    //   success(res) {
+    //    console.log(res.data)
+    //     //这一步很重要，给ne赋值，没有这一步的话，前台就不会显示值      
+    //     that.setData({
+    //       array: res.data
+    //     })
+    //   }
+    // })
   },
 
   /**
@@ -142,3 +169,6 @@ search(key){
 
   }
 })
+
+
+

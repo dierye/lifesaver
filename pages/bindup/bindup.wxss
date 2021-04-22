@@ -37,6 +37,11 @@ button{
   left:195rpx;
   top: 355rpx;
 }
+.belly{
+  position:  absolute;
+  left:325rpx;
+  top: 455rpx;
+}
 
 .foot{
   position:  absolute;
