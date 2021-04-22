@@ -22,16 +22,23 @@
   <!-- 文章尾部：浏览次数、点赞；评论 -->
   <view class="footer">
     <view class="zonghe">
-        <view class="likeNum">         
-          <image src="{{like_imgUrl}}" bindtap="clickLike"></image>
+      
+        <view class="likeNum">
+          <button class="okbtn" width="30%"  bindtap="clickLike">         
+            <image src="{{like_imgUrl}}"></image>
+          </button>
         </view>
       
         <view class="Browse">
-          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E8%AF%84%E8%AE%BA.png?sign=4ded74ea0fa314eee5b7a12171e1c1a9&t=1585573456"></image>
+          <button open-type='getUserInfo' lang="zh_CN" bindgetuserinfo="onGotUserInfo" bindtap="post_comment" class="okbtn" width="40%">
+            <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E8%AF%84%E8%AE%BA.png?sign=4ded74ea0fa314eee5b7a12171e1c1a9&t=1585573456"></image>
+          </button>
         </view>
         
         <view class="share">
-          <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E5%88%86%E4%BA%AB.png?sign=5be9b18e13aa87723acc97a73e579401&t=1585573474"></image>
+          <button open-type="share" class="okbtn" width="30%">
+            <image src="https://6d61-main-wc2xz-1259126940.tcb.qcloud.la/sujin/aid_knowledge/%E5%88%86%E4%BA%AB.png?sign=5be9b18e13aa87723acc97a73e579401&t=1585573474"></image>
+          </button>
         </view>
       </view>
     <!-- 评论 -->
@@ -43,14 +50,16 @@
       </view>
     </block>
     <view>
+      <!--
       <view bindtap="post_comment">
         <button open-type='getUserInfo' lang="zh_CN" bindgetuserinfo="onGotUserInfo">发表评论</button>
       </view>
+      -->
 
       <view hidden="{{hpost_comment}}">
         <!-- 发表评论 -->
         <input class="input" bindinput="getContent" placeholder="请输入评论内容" value="{{content}}"></input>
-        <button class="input_button" type="primary" bindtap="publish"> 发表评论</button>
+        <button open-type="getUserInfo" bindgetuserinfo="bindGetUserInfo" class="input_button" type="primary" bindtap="publish"> 发表评论</button>
       </view>
     </view>
     

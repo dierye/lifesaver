@@ -36,7 +36,7 @@
     "minifyWXSS": true
   },
   "compileType": "miniprogram",
-  "libVersion": "2.11.2",
+  "libVersion": "2.16.0",
   "appid": "wx9f21a5a77d3d27b8",
   "projectname": "LifeSaver",
   "debugOptions": {

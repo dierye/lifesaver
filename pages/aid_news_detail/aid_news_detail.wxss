@@ -31,9 +31,7 @@
   color:#585757;
   line-height: 48rpx;
 }
-.list_detail{
 
-}
  .zonghe{
   flex-flow: row;
   display: flex;
@@ -56,6 +54,17 @@
   text-align: center;
   height: 100%;
 }
+.okbtn{ 
+   height:90rpx;  
+   text-align: center;
+   background-color: transparent;   /*按钮透明*/  
+   border:none;				/*设置按钮边框*/
+}
+.okbtn::after{
+  border:none；
+}
+
+
 .share{
   width: 30%;
   text-align: center;
